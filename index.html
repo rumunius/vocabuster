@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vocabuster</title>
+    <link rel="icon" href="assets/vocabuster-mark.svg" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true">
+      <symbol id="icon-upload" viewBox="0 0 24 24">
+        <path d="M12 3v12" />
+        <path d="m7 8 5-5 5 5" />
+        <path d="M5 15v4h14v-4" />
+      </symbol>
+      <symbol id="icon-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16" />
+        <path d="M10 11v6" />
+        <path d="M14 11v6" />
+        <path d="M6 7l1 14h10l1-14" />
+        <path d="M9 7V4h6v3" />
+      </symbol>
+      <symbol id="icon-refresh" viewBox="0 0 24 24">
+        <path d="M20 12a8 8 0 1 1-2.35-5.65" />
+        <path d="M20 4v6h-6" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5" />
+        <path d="m12 19-7-7 7-7" />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m12 5 7 7-7 7" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="m12 3 2.78 5.63L21 9.54l-4.5 4.38 1.06 6.18L12 17.18 6.44 20.1l1.06-6.18L3 9.54l6.22-.91L12 3Z" />
+      </symbol>
+      <symbol id="icon-shuffle" viewBox="0 0 24 24">
+        <path d="M16 3h5v5" />
+        <path d="M4 20 21 3" />
+        <path d="M21 16v5h-5" />
+        <path d="m15 15 6 6" />
+        <path d="M4 4l5 5" />
+      </symbol>
+      <symbol id="icon-list" viewBox="0 0 24 24">
+        <path d="M8 6h13" />
+        <path d="M8 12h13" />
+        <path d="M8 18h13" />
+        <path d="M3 6h.01" />
+        <path d="M3 12h.01" />
+        <path d="M3 18h.01" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand" aria-label="Vocabuster">
+          <img src="assets/vocabuster-mark.svg" alt="" />
+          <div>
+            <span class="brand-name">Vocabuster</span>
+            <span class="brand-subtitle">English Vocabulary Drill</span>
+          </div>
+        </div>
+        <div class="top-actions">
+          <label class="button primary upload-trigger" for="fileInput" aria-label="上传题库" title="上传题库">
+            <svg><use href="#icon-upload"></use></svg>
+            <span>上传题库</span>
+          </label>
+          <input id="fileInput" class="visually-hidden" type="file" accept=".json,application/json" />
+          <button id="clearDataBtn" class="button ghost" type="button" aria-label="清除缓存" title="清除缓存">
+            <svg><use href="#icon-trash"></use></svg>
+            <span>清除缓存</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="app" class="workspace">
+        <section id="emptyState" class="empty-state">
+          <div class="empty-copy">
+            <span class="eyebrow">No question bank loaded</span>
+            <h1>上传 JSON 后开始刷题</h1>
+            <p>选择项目中的 <strong>data/final.json</strong>，浏览器会保存题库和答题进度。</p>
+          </div>
+          <label class="drop-zone" for="fileInput" id="dropZone">
+            <svg><use href="#icon-upload"></use></svg>
+            <span>拖入或选择 JSON 文件</span>
+          </label>
+        </section>
+
+        <section id="quizState" class="quiz-state hidden">
+          <aside class="control-panel" aria-label="练习控制">
+            <section class="dataset-panel">
+              <div>
+                <span class="panel-label">题库</span>
+                <strong id="datasetName">未命名题库</strong>
+              </div>
+              <dl class="score-grid">
+                <div>
+                  <dt>题量</dt>
+                  <dd id="totalCount">0</dd>
+                </div>
+                <div>
+                  <dt>已答</dt>
+                  <dd id="answeredCount">0</dd>
+                </div>
+                <div>
+                  <dt>正确</dt>
+                  <dd id="correctCount">0</dd>
+                </div>
+                <div>
+                  <dt>收藏</dt>
+                  <dd id="favoriteCount">0</dd>
+                </div>
+              </dl>
+            </section>
+
+            <button
+              id="mobileControlsToggle"
+              class="mobile-controls-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="controlBody"
+            >
+              <svg><use href="#icon-list"></use></svg>
+              <span>练习设置</span>
+              <strong id="mobileControlsSummary">按类型刷</strong>
+            </button>
+
+            <div id="controlBody" class="control-body">
+              <section class="control-section">
+                <span class="panel-label">模式</span>
+                <div class="segmented" id="modeTabs" role="tablist" aria-label="出题模式">
+                  <button type="button" data-mode="type">
+                    <svg><use href="#icon-list"></use></svg>
+                    <span>按类型刷</span>
+                  </button>
+                  <button type="button" data-mode="shuffle">
+                    <svg><use href="#icon-shuffle"></use></svg>
+                    <span>打乱刷题</span>
+                  </button>
+                </div>
+              </section>
+
+              <section class="control-section" id="typeSection">
+                <span class="panel-label">类型</span>
+                <div class="type-grid" id="typePicker"></div>
+              </section>
+
+              <section class="control-section">
+                <label class="switch-row">
+                  <span>即选即判</span>
+                  <input id="instantJudgeToggle" type="checkbox" />
+                  <i></i>
+                </label>
+              </section>
+
+              <section class="control-section">
+                <span class="panel-label">单词汉译</span>
+                <div class="segmented compact" id="translationTabs" role="tablist" aria-label="单词汉译显示">
+                  <button type="button" data-translation="always">总是</button>
+                  <button type="button" data-translation="after">判后</button>
+                  <button type="button" data-translation="never">永不</button>
+                </div>
+              </section>
+
+              <section class="control-section action-stack">
+                <button id="judgeAllBtn" class="button primary full" type="button">
+                  <svg><use href="#icon-check"></use></svg>
+                  <span>一键全判</span>
+                </button>
+                <button id="resetAllBtn" class="button danger full" type="button">
+                  <svg><use href="#icon-refresh"></use></svg>
+                  <span>全部重置</span>
+                </button>
+              </section>
+
+              <section class="control-section">
+                <div class="map-head">
+                  <span class="panel-label">题目</span>
+                  <span id="queueCount">0 / 0</span>
+                </div>
+                <div id="questionMap" class="question-map" aria-label="题目索引"></div>
+              </section>
+            </div>
+          </aside>
+
+          <section class="stage" aria-live="polite">
+            <article id="questionCard" class="question-card"></article>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

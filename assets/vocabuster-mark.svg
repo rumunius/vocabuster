@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Vocabuster mark</title>
+  <desc id="desc">A serif V monogram on an open book.</desc>
+  <rect width="96" height="96" rx="18" fill="#171511"/>
+  <path d="M20 25c10-5 21-4 28 2 7-6 18-7 28-2v46c-10-4-21-4-28 2-7-6-18-6-28-2V25Z" fill="#f6f1e7"/>
+  <path d="M48 27v46" stroke="#b83a29" stroke-width="3" stroke-linecap="round"/>
+  <path d="M31 33h12l7 20 7-20h10L54 65h-9L31 33Z" fill="#171511"/>
+</svg>

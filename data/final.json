@@ -1,0 +1,5045 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "13-001",
+      "type": "构词与词性",
+      "question": "Economists warn that enormous pressures in the region could build up, forcing people to _____ eastwards to areas with more job opportunities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "immigrate",
+          "translate": "移民进入；迁入"
+        },
+        {
+          "key": "B",
+          "text": "emigrate",
+          "translate": "移居国外；迁出"
+        },
+        {
+          "key": "C",
+          "text": "immigrant",
+          "translate": "移民入境者"
+        },
+        {
+          "key": "D",
+          "text": "emigrant",
+          "translate": "移民出境者"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-002",
+      "type": "短语与搭配",
+      "question": "Witnesses were asked to stick to the facts and leave _________ all emotion and sentiment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "aside",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "out",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "behind",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "alone",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-003",
+      "type": "近义词",
+      "question": "As a senior clerk of the company, most of his jobs are essentially desk-bound, and [clerical] or managerial in nature.",
+      "options": [
+        {
+          "key": "A",
+          "text": "numerical",
+          "translate": "数字的"
+        },
+        {
+          "key": "B",
+          "text": "administrative",
+          "translate": "行政的；管理的"
+        },
+        {
+          "key": "C",
+          "text": "academic",
+          "translate": "学术的"
+        },
+        {
+          "key": "D",
+          "text": "technical",
+          "translate": "技术的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-004",
+      "type": "短语与搭配",
+      "question": "This company is ready to roll ________ a trial program to spur sales of electric automobiles and vehicles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "up",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "out",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "away",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-005",
+      "type": "构词与词性",
+      "question": "During the Chengdu World University Games, some areas of Chengdu implemented ________ Day Driving policy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alternated",
+          "translate": "交替了的"
+        },
+        {
+          "key": "B",
+          "text": "Alternative",
+          "translate": "可替代的；另一种的"
+        },
+        {
+          "key": "C",
+          "text": "Alternate",
+          "translate": "交替的"
+        },
+        {
+          "key": "D",
+          "text": "Alterable",
+          "translate": "可改变的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-006",
+      "type": "构词与词性",
+      "question": "After the _____ of last week's defeat, the Yankees were back on form and wanted to win their honor back.",
+      "options": [
+        {
+          "key": "A",
+          "text": "humidity",
+          "translate": "湿度"
+        },
+        {
+          "key": "B",
+          "text": "humility",
+          "translate": "谦逊"
+        },
+        {
+          "key": "C",
+          "text": "humiliation",
+          "translate": "羞辱"
+        },
+        {
+          "key": "D",
+          "text": "humanity",
+          "translate": "人性；人类"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-007",
+      "type": "短语与搭配",
+      "question": "The reason for my recommendation is that this film gives us a peep _____ the curtain at a Broadway musical.",
+      "options": [
+        {
+          "key": "A",
+          "text": "around",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "behind",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "under",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-008",
+      "type": "短语与搭配",
+      "question": "After years of preparation and training, the team began their expedition _______ earnest, determined to conquer the highest mountain of the area.",
+      "options": [
+        {
+          "key": "A",
+          "text": "of",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "in",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-009",
+      "type": "短语与搭配",
+      "question": "The China-made airplane C919 departed _______ Shanghai Hongqiao International Airport, marking a significant milestone for the country's aviation industry.",
+      "options": [
+        {
+          "key": "A",
+          "text": "away",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "off",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "from",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "at",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-010",
+      "type": "短语与搭配",
+      "question": "The detective went to the ball [in disguise] to observe the suspects without being recognized.",
+      "options": [
+        {
+          "key": "A",
+          "text": "hiding true identity",
+          "translate": "隐藏真实身份"
+        },
+        {
+          "key": "B",
+          "text": "making a face",
+          "translate": "做鬼脸"
+        },
+        {
+          "key": "C",
+          "text": "playing down",
+          "translate": "淡化"
+        },
+        {
+          "key": "D",
+          "text": "putting on dancing shoes",
+          "translate": "穿上舞鞋"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-011",
+      "type": "构词与词性",
+      "question": "Despite the reported looming prospect, the CEO expresses the cautious _______ about the investment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "optimism",
+          "translate": "乐观"
+        },
+        {
+          "key": "B",
+          "text": "optimum",
+          "translate": "最佳的；最佳状态"
+        },
+        {
+          "key": "C",
+          "text": "optimist",
+          "translate": "乐观主义者"
+        },
+        {
+          "key": "D",
+          "text": "optician",
+          "translate": "眼镜商；验光师"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-012",
+      "type": "短语与搭配",
+      "question": "The government has launched a crackdown ________ off-campus tutoring, aiming to relieve the burden to students.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "about",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-013",
+      "type": "近义词",
+      "question": "Rescue attempts have been [hampered] by the bad weather and fears of another earthquake.",
+      "options": [
+        {
+          "key": "A",
+          "text": "persisted",
+          "translate": "坚持；持续"
+        },
+        {
+          "key": "B",
+          "text": "prevented",
+          "translate": "阻止"
+        },
+        {
+          "key": "C",
+          "text": "persevered",
+          "translate": "坚持不懈"
+        },
+        {
+          "key": "D",
+          "text": "presented",
+          "translate": "呈现；提出"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-014",
+      "type": "近义词",
+      "question": "The country experienced an economic [depression] in the 1930s, resulting in widespread unemployment, business failures, and financial hardships for its citizens.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sadness",
+          "translate": "悲伤"
+        },
+        {
+          "key": "B",
+          "text": "pressure",
+          "translate": "压力"
+        },
+        {
+          "key": "C",
+          "text": "downturn",
+          "translate": "下滑；衰退"
+        },
+        {
+          "key": "D",
+          "text": "frustration",
+          "translate": "挫折；沮丧"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-015",
+      "type": "近义词",
+      "question": "Despite numerous challenges and dangers, the [courageous] firefighters bravely entered the burning building to rescue the trapped occupants.",
+      "options": [
+        {
+          "key": "A",
+          "text": "ruthless",
+          "translate": "无情的"
+        },
+        {
+          "key": "B",
+          "text": "fearless",
+          "translate": "无畏的"
+        },
+        {
+          "key": "C",
+          "text": "considerate",
+          "translate": "体贴的"
+        },
+        {
+          "key": "D",
+          "text": "advantageous",
+          "translate": "有利的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-016",
+      "type": "构词与词性",
+      "question": "The man wore a _______ expression on his face and showed no sympathy to his wife.",
+      "options": [
+        {
+          "key": "A",
+          "text": "passing",
+          "translate": "经过的；短暂的"
+        },
+        {
+          "key": "B",
+          "text": "passive",
+          "translate": "被动的；消极的"
+        },
+        {
+          "key": "C",
+          "text": "passionate",
+          "translate": "热情的"
+        },
+        {
+          "key": "D",
+          "text": "passable",
+          "translate": "尚可的；可通行的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-017",
+      "type": "近义词",
+      "question": "Compared with other industrial nations, the economic recession in Germany has been comparatively [mild] over the past 3 years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "light",
+          "translate": "轻的；浅的"
+        },
+        {
+          "key": "B",
+          "text": "limited",
+          "translate": "有限的"
+        },
+        {
+          "key": "C",
+          "text": "temperate",
+          "translate": "温和的"
+        },
+        {
+          "key": "D",
+          "text": "moderate",
+          "translate": "温和的；适度的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-018",
+      "type": "构词与词性",
+      "question": "These refugees are in a miserable state, ________, homeless, half-starved, unloved and exhausted.",
+      "options": [
+        {
+          "key": "A",
+          "text": "ragged",
+          "translate": "衣衫褴褛的"
+        },
+        {
+          "key": "B",
+          "text": "raged",
+          "translate": "发怒；肆虐"
+        },
+        {
+          "key": "C",
+          "text": "ranged",
+          "translate": "排列；变化"
+        },
+        {
+          "key": "D",
+          "text": "ranked",
+          "translate": "排名"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-019",
+      "type": "短语与搭配",
+      "question": "Although it was tough, the negotiation about the border has been conducted ________ a positive manner.",
+      "options": [
+        {
+          "key": "A",
+          "text": "by",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "in",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-020",
+      "type": "短语与搭配",
+      "question": "In her current position, Ann broke through the [glass ceiling] as the first woman to reach senior management level in the company.",
+      "options": [
+        {
+          "key": "A",
+          "text": "social network",
+          "translate": "社交网络"
+        },
+        {
+          "key": "B",
+          "text": "peer isolation",
+          "translate": "同伴孤立"
+        },
+        {
+          "key": "C",
+          "text": "invisible barrier",
+          "translate": "无形障碍"
+        },
+        {
+          "key": "D",
+          "text": "racial discrimination",
+          "translate": "种族歧视"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-021",
+      "type": "短语与搭配",
+      "question": "After a year's trial, David Johnson was finally convicted ______ murder and sentenced to life imprisonment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "as",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "of",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-022",
+      "type": "短语与搭配",
+      "question": "The woman couldn’t get used to the [hustle and bustle] of city life, so she decided to return to her hometown.",
+      "options": [
+        {
+          "key": "A",
+          "text": "harmful environment",
+          "translate": "有害环境"
+        },
+        {
+          "key": "B",
+          "text": "stress and pressure",
+          "translate": "紧张和压力"
+        },
+        {
+          "key": "C",
+          "text": "fierce competition",
+          "translate": "激烈竞争"
+        },
+        {
+          "key": "D",
+          "text": "noise and quick pace",
+          "translate": "喧闹和快节奏"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-023",
+      "type": "短语与搭配",
+      "question": "Over the past 5 decades, he had developed strong loyalty ________ the Stewart family, and therefore became a true member of the family.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "for",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-024",
+      "type": "短语与搭配",
+      "question": "The public is accusing this company of having prejudice ________ the female workforce.",
+      "options": [
+        {
+          "key": "A",
+          "text": "against",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "to",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-025",
+      "type": "近义词",
+      "question": "Blue often conveys a sense of [tranquility] because maybe we subconsciously associate the color with blue skies and oceans.",
+      "options": [
+        {
+          "key": "A",
+          "text": "ambition",
+          "translate": "雄心"
+        },
+        {
+          "key": "B",
+          "text": "calmness",
+          "translate": "平静；镇定"
+        },
+        {
+          "key": "C",
+          "text": "confidence",
+          "translate": "信心"
+        },
+        {
+          "key": "D",
+          "text": "expectation",
+          "translate": "期望"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-026",
+      "type": "短语与搭配",
+      "question": "Retirees in this company can receive a substantial payment in the _______ of stocks and bonuses.",
+      "options": [
+        {
+          "key": "A",
+          "text": "form",
+          "translate": "形式"
+        },
+        {
+          "key": "B",
+          "text": "formation",
+          "translate": "形成；构成"
+        },
+        {
+          "key": "C",
+          "text": "formula",
+          "translate": "公式；方案"
+        },
+        {
+          "key": "D",
+          "text": "format",
+          "translate": "格式"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-027",
+      "type": "近义词",
+      "question": "The debater calmly and confidently ________ the opponent's claim with logical reasoning and supporting evidence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "refused",
+          "translate": "拒绝"
+        },
+        {
+          "key": "B",
+          "text": "refuted",
+          "translate": "反驳"
+        },
+        {
+          "key": "C",
+          "text": "rejected",
+          "translate": "拒绝；驳回"
+        },
+        {
+          "key": "D",
+          "text": "resisted",
+          "translate": "抵抗；抗拒"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-028",
+      "type": "近义词",
+      "question": "If you continue to make fun of others like that, you will _____ the good opinion of everyone.",
+      "options": [
+        {
+          "key": "A",
+          "text": "fling",
+          "translate": "扔；猛冲"
+        },
+        {
+          "key": "B",
+          "text": "flush",
+          "translate": "冲洗；脸红"
+        },
+        {
+          "key": "C",
+          "text": "forge",
+          "translate": "锻造；伪造"
+        },
+        {
+          "key": "D",
+          "text": "forfeit",
+          "translate": "丧失；被罚没"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-029",
+      "type": "近义词",
+      "question": "Shenzhen, a small seaside village in Guangdong Province, has [mushroomed] to a crowded city of over 10 million people in the past four decades.",
+      "options": [
+        {
+          "key": "A",
+          "text": "suddenly shrank",
+          "translate": "突然缩小"
+        },
+        {
+          "key": "B",
+          "text": "quickly developed",
+          "translate": "迅速发展"
+        },
+        {
+          "key": "C",
+          "text": "immediately converted",
+          "translate": "立即转变"
+        },
+        {
+          "key": "D",
+          "text": "completely assembled",
+          "translate": "完全组装起来"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-030",
+      "type": "构词与词性",
+      "question": "These students have difficulty in accomplishing their goals, as they do not have the ______ motivation to push themselves.",
+      "options": [
+        {
+          "key": "A",
+          "text": "intricate",
+          "translate": "复杂精细的"
+        },
+        {
+          "key": "B",
+          "text": "introverted",
+          "translate": "内向的"
+        },
+        {
+          "key": "C",
+          "text": "intrinsic",
+          "translate": "内在的；固有的"
+        },
+        {
+          "key": "D",
+          "text": "introspective",
+          "translate": "内省的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-031",
+      "type": "构词与词性",
+      "question": "It's difficult to be enrolled in that university, which means it will ________ all the students who fail to reach its requirements.",
+      "options": [
+        {
+          "key": "A",
+          "text": "include",
+          "translate": "包括"
+        },
+        {
+          "key": "B",
+          "text": "conclude",
+          "translate": "得出结论；结束"
+        },
+        {
+          "key": "C",
+          "text": "exclude",
+          "translate": "排除"
+        },
+        {
+          "key": "D",
+          "text": "clue",
+          "translate": "线索"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-032",
+      "type": "构词与词性",
+      "question": "The insurance policy provides comprehensive ______ for medical expenses, ensuring that the insured is protected in case of any unexpected health issues.",
+      "options": [
+        {
+          "key": "A",
+          "text": "average",
+          "translate": "平均；普通"
+        },
+        {
+          "key": "B",
+          "text": "beverage",
+          "translate": "饮料"
+        },
+        {
+          "key": "C",
+          "text": "storage",
+          "translate": "储存"
+        },
+        {
+          "key": "D",
+          "text": "coverage",
+          "translate": "覆盖范围；保险保障"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-033",
+      "type": "近义词",
+      "question": "For a long time, this mountain village has been underdeveloped due to the [barren] field in the region.",
+      "options": [
+        {
+          "key": "A",
+          "text": "fertile",
+          "translate": "肥沃的"
+        },
+        {
+          "key": "B",
+          "text": "unproductive",
+          "translate": "贫瘠的；无产出的"
+        },
+        {
+          "key": "C",
+          "text": "invaluable",
+          "translate": "极宝贵的"
+        },
+        {
+          "key": "D",
+          "text": "versatile",
+          "translate": "多才多艺的；多用途的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-034",
+      "type": "短语与搭配",
+      "question": "Steve Jobs built his own computer company [from scratch] and became a multimillionaire before his thirtieth birthday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "without any help",
+          "translate": "没有任何帮助"
+        },
+        {
+          "key": "B",
+          "text": "making all his efforts",
+          "translate": "尽其全部努力"
+        },
+        {
+          "key": "C",
+          "text": "using his own way",
+          "translate": "用自己的方式"
+        },
+        {
+          "key": "D",
+          "text": "with no prior basis",
+          "translate": "没有先前基础"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-035",
+      "type": "构词与词性",
+      "question": "As difficult as it looks, one may be surprised to find that there are a/an ______ of ways to tackle this issue.",
+      "options": [
+        {
+          "key": "A",
+          "text": "multitude",
+          "translate": "大量；众多"
+        },
+        {
+          "key": "B",
+          "text": "altitude",
+          "translate": "海拔；高度"
+        },
+        {
+          "key": "C",
+          "text": "latitude",
+          "translate": "纬度；自由度"
+        },
+        {
+          "key": "D",
+          "text": "attitude",
+          "translate": "态度"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-036",
+      "type": "构词与词性",
+      "question": "There are only two powers in the world, the sword and the pen; and in the end the former is always conquered by the ________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "late",
+          "translate": "迟的；已故的"
+        },
+        {
+          "key": "B",
+          "text": "later",
+          "translate": "后来；较晚的"
+        },
+        {
+          "key": "C",
+          "text": "latter",
+          "translate": "后者"
+        },
+        {
+          "key": "D",
+          "text": "latest",
+          "translate": "最新的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-037",
+      "type": "短语与搭配",
+      "question": "The old man traveled by train for two days, just to apologize to his son in person, but his son was not interested in a reconciliation _______ his father.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "between",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "on",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-038",
+      "type": "近义词",
+      "question": "The [famous] artist's latest masterpiece fascinated audience around the world.",
+      "options": [
+        {
+          "key": "A",
+          "text": "notorious",
+          "translate": "臭名昭著的"
+        },
+        {
+          "key": "B",
+          "text": "renowned",
+          "translate": "著名的"
+        },
+        {
+          "key": "C",
+          "text": "fashionable",
+          "translate": "时髦的"
+        },
+        {
+          "key": "D",
+          "text": "outdated",
+          "translate": "过时的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-039",
+      "type": "构词与词性",
+      "question": "Whether there should be commercial _______________ of the natural resources in the country is still on hot discussion in the meeting.",
+      "options": [
+        {
+          "key": "A",
+          "text": "implementation",
+          "translate": "实施"
+        },
+        {
+          "key": "B",
+          "text": "limitation",
+          "translate": "限制"
+        },
+        {
+          "key": "C",
+          "text": "confrontation",
+          "translate": "对抗"
+        },
+        {
+          "key": "D",
+          "text": "exploitation",
+          "translate": "开发；剥削"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-040",
+      "type": "短语与搭配",
+      "question": "The artist always tried breaking _________ convention in everything she made, ignoring all the accepted norms of her contemporaries.",
+      "options": [
+        {
+          "key": "A",
+          "text": "down",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "into",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "away",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "with",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-041",
+      "type": "近义词",
+      "question": "Many jobs were lost in this country as it sinks deeper into the economic and social [recession].",
+      "options": [
+        {
+          "key": "A",
+          "text": "depression",
+          "translate": "抑郁；萧条"
+        },
+        {
+          "key": "B",
+          "text": "progression",
+          "translate": "进展；连续"
+        },
+        {
+          "key": "C",
+          "text": "fluctuation",
+          "translate": "波动"
+        },
+        {
+          "key": "D",
+          "text": "reflection",
+          "translate": "反映；反思"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-042",
+      "type": "构词与词性",
+      "question": "Generally speaking, young people tend to be more aggressive while the old are more _______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "conserve",
+          "translate": "保护；节约"
+        },
+        {
+          "key": "B",
+          "text": "conservative",
+          "translate": "保守的"
+        },
+        {
+          "key": "C",
+          "text": "conservation",
+          "translate": "保护；保存"
+        },
+        {
+          "key": "D",
+          "text": "conserving",
+          "translate": "保护；节约中"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-043",
+      "type": "近义词",
+      "question": "The employees are given quite decent salaries, but we are worried that [unsociable] working hours could lead to psychological problems.",
+      "options": [
+        {
+          "key": "A",
+          "text": "unaccountable",
+          "translate": "无法解释的"
+        },
+        {
+          "key": "B",
+          "text": "unbearable",
+          "translate": "难以忍受的"
+        },
+        {
+          "key": "C",
+          "text": "solitary",
+          "translate": "孤独的；单独的"
+        },
+        {
+          "key": "D",
+          "text": "voluntary",
+          "translate": "自愿的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-044",
+      "type": "近义词",
+      "question": "He is a [mean] person. He never spread his warmth to other people, not to mention the use of his car.",
+      "options": [
+        {
+          "key": "A",
+          "text": "inanimate",
+          "translate": "无生命的"
+        },
+        {
+          "key": "B",
+          "text": "unreliable",
+          "translate": "不可靠的"
+        },
+        {
+          "key": "C",
+          "text": "ungenerous",
+          "translate": "吝啬的"
+        },
+        {
+          "key": "D",
+          "text": "shameless",
+          "translate": "无耻的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-045",
+      "type": "短语与搭配",
+      "question": "Quite many adolescents nowadays feel constrained ________ expressing true feelings to their parents due to the generation gap.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "from",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "by",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "through",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-046",
+      "type": "构词与词性",
+      "question": "The second speaker's main ________ is that doctors should do more to encourage healthy lifestyle .",
+      "options": [
+        {
+          "key": "A",
+          "text": "contentment",
+          "translate": "满足"
+        },
+        {
+          "key": "B",
+          "text": "contention",
+          "translate": "论点；争论"
+        },
+        {
+          "key": "C",
+          "text": "contest",
+          "translate": "竞赛；争论"
+        },
+        {
+          "key": "D",
+          "text": "contestant",
+          "translate": "参赛者"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-047",
+      "type": "短语与搭配",
+      "question": "Some forethought and preparation are necessary before you embark _____ the financial project.",
+      "options": [
+        {
+          "key": "A",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "to",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-048",
+      "type": "短语与搭配",
+      "question": "During the second World War, the pilot was forced to land in enemy territory and [kept captive] for 6 month there.",
+      "options": [
+        {
+          "key": "A",
+          "text": "hidden away",
+          "translate": "藏起来"
+        },
+        {
+          "key": "B",
+          "text": "lost contact",
+          "translate": "失去联系"
+        },
+        {
+          "key": "C",
+          "text": "thrown in jail",
+          "translate": "被关进监狱"
+        },
+        {
+          "key": "D",
+          "text": "sentenced to death",
+          "translate": "被判死刑"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-049",
+      "type": "近义词",
+      "question": "The different degrees of difficulty are [designated] by the numbers 1, 2 and 3.",
+      "options": [
+        {
+          "key": "A",
+          "text": "memorized",
+          "translate": "记住"
+        },
+        {
+          "key": "B",
+          "text": "symbolized",
+          "translate": "象征；表示"
+        },
+        {
+          "key": "C",
+          "text": "identified",
+          "translate": "识别；确认"
+        },
+        {
+          "key": "D",
+          "text": "simplified",
+          "translate": "简化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-050",
+      "type": "短语与搭配",
+      "question": "Prior________starting their journey, the explorers made careful preparations and conducted extensive researches.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "in",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-051",
+      "type": "近义词",
+      "question": "Because there was serious injury for a large number of people, the government [launched] an investigation into the incident.",
+      "options": [
+        {
+          "key": "A",
+          "text": "promoted",
+          "translate": "促进；提升"
+        },
+        {
+          "key": "B",
+          "text": "conducted",
+          "translate": "进行；实施"
+        },
+        {
+          "key": "C",
+          "text": "organized",
+          "translate": "组织；安排"
+        },
+        {
+          "key": "D",
+          "text": "required",
+          "translate": "要求；需要"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-052",
+      "type": "构词与词性",
+      "question": "Mary's ________ departure from the press conference without any explanation caused a lot of speculation about what went wrong.",
+      "options": [
+        {
+          "key": "A",
+          "text": "abrupt",
+          "translate": "突然的；唐突的"
+        },
+        {
+          "key": "B",
+          "text": "corrupt",
+          "translate": "腐败的；使腐败"
+        },
+        {
+          "key": "C",
+          "text": "interrupt",
+          "translate": "打断"
+        },
+        {
+          "key": "D",
+          "text": "erupt",
+          "translate": "爆发"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-053",
+      "type": "近义词",
+      "question": "For almost all its history, the study of modular arithmetic has been driven purely by its [inherent] beauty and by human curiosity.",
+      "options": [
+        {
+          "key": "A",
+          "text": "intricate",
+          "translate": "复杂精细的"
+        },
+        {
+          "key": "B",
+          "text": "intrinsic",
+          "translate": "内在的；固有的"
+        },
+        {
+          "key": "C",
+          "text": "intuitive",
+          "translate": "直觉的"
+        },
+        {
+          "key": "D",
+          "text": "intriguing",
+          "translate": "有趣的；引人入胜的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-054",
+      "type": "短语与搭配",
+      "question": "The government made a solemn pledge that it would never concede any territory ________ other nations.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "by",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "to",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-055",
+      "type": "短语与搭配",
+      "question": "The orange used for this drink is a branch of the sweet oranges that are indigenous _______ East Asia.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "of",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "with",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-056",
+      "type": "近义词",
+      "question": "The reason for the low [turnout] at the football match could be that the prospect of a thunder storm scared people away.",
+      "options": [
+        {
+          "key": "A",
+          "text": "appearance",
+          "translate": "出现；外表"
+        },
+        {
+          "key": "B",
+          "text": "annoyance",
+          "translate": "烦恼；恼怒"
+        },
+        {
+          "key": "C",
+          "text": "attendance",
+          "translate": "出席；到场人数"
+        },
+        {
+          "key": "D",
+          "text": "arrogance",
+          "translate": "傲慢"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-057",
+      "type": "短语与搭配",
+      "question": "These file pages are all out of ________; how can I send them to my boss?",
+      "options": [
+        {
+          "key": "A",
+          "text": "law",
+          "translate": "法律"
+        },
+        {
+          "key": "B",
+          "text": "order",
+          "translate": "顺序；秩序"
+        },
+        {
+          "key": "C",
+          "text": "rule",
+          "translate": "规则；统治"
+        },
+        {
+          "key": "D",
+          "text": "regulation",
+          "translate": "规定"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-058",
+      "type": "构词与词性",
+      "question": "The successful execution of the project required strong ______ among various teams, each handling different aspects to achieve the desired outcome.",
+      "options": [
+        {
+          "key": "A",
+          "text": "coordination",
+          "translate": "协调"
+        },
+        {
+          "key": "B",
+          "text": "coordinated",
+          "translate": "协调的"
+        },
+        {
+          "key": "C",
+          "text": "coordinate",
+          "translate": "协调；坐标"
+        },
+        {
+          "key": "D",
+          "text": "coordinator",
+          "translate": "协调员"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-059",
+      "type": "近义词",
+      "question": "The night sky ______ with countless beautiful stars, creating a breathtaking view that filled their hearts with awe and wonder.",
+      "options": [
+        {
+          "key": "A",
+          "text": "glanced",
+          "translate": "瞥见"
+        },
+        {
+          "key": "B",
+          "text": "glimpsed",
+          "translate": "瞥见"
+        },
+        {
+          "key": "C",
+          "text": "glided",
+          "translate": "滑行"
+        },
+        {
+          "key": "D",
+          "text": "glittered",
+          "translate": "闪闪发光"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-060",
+      "type": "构词与词性",
+      "question": "The boss__________ that Lily was responsible for the mistake, but it turned out that he was wrong.",
+      "options": [
+        {
+          "key": "A",
+          "text": "resumed",
+          "translate": "恢复；重新开始"
+        },
+        {
+          "key": "B",
+          "text": "consumed",
+          "translate": "消耗；消费"
+        },
+        {
+          "key": "C",
+          "text": "presumed",
+          "translate": "推定；假定"
+        },
+        {
+          "key": "D",
+          "text": "costumed",
+          "translate": "穿戏服的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-061",
+      "type": "近义词",
+      "question": "The forthcoming [fortnight] presents the first major test for the new young CEO of the company.",
+      "options": [
+        {
+          "key": "A",
+          "text": "one week",
+          "translate": "一周"
+        },
+        {
+          "key": "B",
+          "text": "one month",
+          "translate": "一个月"
+        },
+        {
+          "key": "C",
+          "text": "two weeks",
+          "translate": "两周"
+        },
+        {
+          "key": "D",
+          "text": "two months",
+          "translate": "两个月"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-062",
+      "type": "短语与搭配",
+      "question": "Many flight attendants, despite the initial excitement and enthusiasm of travelling around the world, gradually grow _______ flights.",
+      "options": [
+        {
+          "key": "A",
+          "text": "out of",
+          "translate": "出于；缺少"
+        },
+        {
+          "key": "B",
+          "text": "weary of",
+          "translate": "厌倦"
+        },
+        {
+          "key": "C",
+          "text": "away from",
+          "translate": "远离"
+        },
+        {
+          "key": "D",
+          "text": "apart from",
+          "translate": "除……之外"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-063",
+      "type": "短语与搭配",
+      "question": "The show is very important so the fashion designer is very particular _______ the colors they choose.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "about",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-064",
+      "type": "短语与搭配",
+      "question": "The city is full of clubs, karaoke bars and live shows, a great place to enjoy a lively nightlife for the [night owls].",
+      "options": [
+        {
+          "key": "A",
+          "text": "people who stay up late",
+          "translate": "熬夜的人"
+        },
+        {
+          "key": "B",
+          "text": "people who get up late",
+          "translate": "起床晚的人"
+        },
+        {
+          "key": "C",
+          "text": "people who go to bed early",
+          "translate": "早睡的人"
+        },
+        {
+          "key": "D",
+          "text": "people who get up early",
+          "translate": "早起的人"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-065",
+      "type": "构词与词性",
+      "question": "Since John was a child, he had always ________ to become the first black president of his country.",
+      "options": [
+        {
+          "key": "A",
+          "text": "conspired",
+          "translate": "密谋"
+        },
+        {
+          "key": "B",
+          "text": "aspired",
+          "translate": "渴望；立志"
+        },
+        {
+          "key": "C",
+          "text": "inspired",
+          "translate": "启发；激励"
+        },
+        {
+          "key": "D",
+          "text": "expired",
+          "translate": "过期；期满"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-066",
+      "type": "短语与搭配",
+      "question": "Readers familiar _________ English literature will find this movie contains a lot of elements from Shakespeare's works.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "with",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-067",
+      "type": "短语与搭配",
+      "question": "When visiting the zoo, the children observed that elephants collaborated _______ looking after their young.",
+      "options": [
+        {
+          "key": "A",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "at",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-068",
+      "type": "构词与词性",
+      "question": "It was very ______ of them to buy luxuries when they could barely pay their bills.",
+      "options": [
+        {
+          "key": "A",
+          "text": "extravagant",
+          "translate": "奢侈的"
+        },
+        {
+          "key": "B",
+          "text": "extravagance",
+          "translate": "奢侈；浪费"
+        },
+        {
+          "key": "C",
+          "text": "extravagate",
+          "translate": "挥霍"
+        },
+        {
+          "key": "D",
+          "text": "extravagated",
+          "translate": "挥霍了的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-069",
+      "type": "近义词",
+      "question": "There appears to be another [outbreak] of sickness among the animals living in the rainforest.",
+      "options": [
+        {
+          "key": "A",
+          "text": "outcome",
+          "translate": "结果"
+        },
+        {
+          "key": "B",
+          "text": "outset",
+          "translate": "开端"
+        },
+        {
+          "key": "C",
+          "text": "outlook",
+          "translate": "前景；看法"
+        },
+        {
+          "key": "D",
+          "text": "outburst",
+          "translate": "爆发"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-070",
+      "type": "短语与搭配",
+      "question": "The newly passed law states that anyone committing the offence is liable________ imprisonment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "at",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-071",
+      "type": "近义词",
+      "question": "The [fall] in the number of heart disease is largely due to the measures taken by governments in diet.",
+      "options": [
+        {
+          "key": "A",
+          "text": "decline",
+          "translate": "下降；衰退"
+        },
+        {
+          "key": "B",
+          "text": "decay",
+          "translate": "衰败；腐烂"
+        },
+        {
+          "key": "C",
+          "text": "defeat",
+          "translate": "失败；击败"
+        },
+        {
+          "key": "D",
+          "text": "deposit",
+          "translate": "存款；沉积物"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-072",
+      "type": "构词与词性",
+      "question": "Global environmental problems, such as global warming and ocean pollution, should be dealt with through international cooperation, rather than _______ action.",
+      "options": [
+        {
+          "key": "A",
+          "text": "unilateral",
+          "translate": "单边的"
+        },
+        {
+          "key": "B",
+          "text": "bilateral",
+          "translate": "双边的"
+        },
+        {
+          "key": "C",
+          "text": "multilateral",
+          "translate": "多边的"
+        },
+        {
+          "key": "D",
+          "text": "collateral",
+          "translate": "附带的；抵押品"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-073",
+      "type": "构词与词性",
+      "question": "There is an apparent ________ between the needs of workers and those of bosses, thus conflicts arise every now and then.",
+      "options": [
+        {
+          "key": "A",
+          "text": "contradiction",
+          "translate": "矛盾"
+        },
+        {
+          "key": "B",
+          "text": "contract",
+          "translate": "合同；收缩"
+        },
+        {
+          "key": "C",
+          "text": "contribution",
+          "translate": "贡献"
+        },
+        {
+          "key": "D",
+          "text": "contraction",
+          "translate": "收缩"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-074",
+      "type": "构词与词性",
+      "question": "The hikers reached the summit after a challenging climb, where they were rewarded with breathtaking views of the surrounding landscape from the high ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "elevator",
+          "translate": "电梯"
+        },
+        {
+          "key": "B",
+          "text": "elevation",
+          "translate": "高度；海拔"
+        },
+        {
+          "key": "C",
+          "text": "dictate",
+          "translate": "命令；听写"
+        },
+        {
+          "key": "D",
+          "text": "dictation",
+          "translate": "听写；口述"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-075",
+      "type": "短语与搭配",
+      "question": "When the teacher left the room, the student saw a ______ of keys hung from his belt.",
+      "options": [
+        {
+          "key": "A",
+          "text": "bunch",
+          "translate": "束；串；一群"
+        },
+        {
+          "key": "B",
+          "text": "bulk",
+          "translate": "大批；主体"
+        },
+        {
+          "key": "C",
+          "text": "battery",
+          "translate": "一组；电池"
+        },
+        {
+          "key": "D",
+          "text": "branch",
+          "translate": "分支；树枝"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-076",
+      "type": "构词与词性",
+      "question": "The company apologized for the ______, which resulted in serious consequences.",
+      "options": [
+        {
+          "key": "A",
+          "text": "overview",
+          "translate": "概述"
+        },
+        {
+          "key": "B",
+          "text": "oversight",
+          "translate": "疏忽；监督"
+        },
+        {
+          "key": "C",
+          "text": "oversee",
+          "translate": "监督"
+        },
+        {
+          "key": "D",
+          "text": "overwatch",
+          "translate": "守望；监视"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-077",
+      "type": "构词与词性",
+      "question": "A careful female observer can easily ________ a note of unhappiness in her voice.",
+      "options": [
+        {
+          "key": "A",
+          "text": "perceive",
+          "translate": "察觉；感知"
+        },
+        {
+          "key": "B",
+          "text": "receive",
+          "translate": "收到"
+        },
+        {
+          "key": "C",
+          "text": "deceive",
+          "translate": "欺骗"
+        },
+        {
+          "key": "D",
+          "text": "conceive",
+          "translate": "构想；怀孕"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-078",
+      "type": "短语与搭配",
+      "question": "Joe, the youngest child in the family, is undoubtedly [the apple of his parents' eye].",
+      "options": [
+        {
+          "key": "A",
+          "text": "his parents' apple",
+          "translate": "他父母的苹果"
+        },
+        {
+          "key": "B",
+          "text": "his parents' treasure",
+          "translate": "他父母的宝贝"
+        },
+        {
+          "key": "C",
+          "text": "his parents' eye",
+          "translate": "他父母的眼睛"
+        },
+        {
+          "key": "D",
+          "text": "his parents' property",
+          "translate": "他父母的财产"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-079",
+      "type": "构词与词性",
+      "question": "It is generally required that passengers turn off their mobile phones before the________ of the flight.",
+      "options": [
+        {
+          "key": "A",
+          "text": "commentary",
+          "translate": "评论；解说"
+        },
+        {
+          "key": "B",
+          "text": "comment",
+          "translate": "评论"
+        },
+        {
+          "key": "C",
+          "text": "commerce",
+          "translate": "商业"
+        },
+        {
+          "key": "D",
+          "text": "commencement",
+          "translate": "开始；毕业典礼"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-080",
+      "type": "短语与搭配",
+      "question": "It is the CEO's duty to preside_________ the board meeting to discuss important strategies and decisions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "over",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-081",
+      "type": "短语与搭配",
+      "question": "Unexpectedly, the judge has issued a warrant _________ the arrest of the suspect.",
+      "options": [
+        {
+          "key": "A",
+          "text": "against",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "at",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-082",
+      "type": "近义词",
+      "question": "The anniversary should be _______ to highlight the importance of peace and spirit of patriotism.",
+      "options": [
+        {
+          "key": "A",
+          "text": "commemorated",
+          "translate": "纪念"
+        },
+        {
+          "key": "B",
+          "text": "compiled",
+          "translate": "编纂；汇编"
+        },
+        {
+          "key": "C",
+          "text": "commuted",
+          "translate": "减刑；通勤"
+        },
+        {
+          "key": "D",
+          "text": "composed",
+          "translate": "组成；作曲；镇定的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "13-083",
+      "type": "近义词",
+      "question": "His failure in the Olympic Games made him feel [gloomy] about his future career.",
+      "options": [
+        {
+          "key": "A",
+          "text": "deprived",
+          "translate": "被剥夺的"
+        },
+        {
+          "key": "B",
+          "text": "depressed",
+          "translate": "沮丧的；萧条的"
+        },
+        {
+          "key": "C",
+          "text": "despised",
+          "translate": "被鄙视的"
+        },
+        {
+          "key": "D",
+          "text": "desolated",
+          "translate": "荒凉的；悲惨的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-084",
+      "type": "近义词",
+      "question": "In a hurry to leave the room, Nancy ________ her backpack and put some books and stuff inside it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "gripped",
+          "translate": "紧握"
+        },
+        {
+          "key": "B",
+          "text": "grinned",
+          "translate": "咧嘴笑"
+        },
+        {
+          "key": "C",
+          "text": "grabbed",
+          "translate": "抓住"
+        },
+        {
+          "key": "D",
+          "text": "grinded",
+          "translate": "磨碎"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-085",
+      "type": "短语与搭配",
+      "question": "As a patient with high blood pressure, he has to ______ to a strict low-fat and low-salt diet.",
+      "options": [
+        {
+          "key": "A",
+          "text": "adopt",
+          "translate": "采纳；收养"
+        },
+        {
+          "key": "B",
+          "text": "aspire",
+          "translate": "渴望；追求"
+        },
+        {
+          "key": "C",
+          "text": "adhere",
+          "translate": "遵守；坚持"
+        },
+        {
+          "key": "D",
+          "text": "associate",
+          "translate": "联想；联系"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-086",
+      "type": "近义词",
+      "question": "This riddle was so complex that it [puzzled] even the most experienced puzzle solver in this team.",
+      "options": [
+        {
+          "key": "A",
+          "text": "preoccupied",
+          "translate": "心事重重的；占据"
+        },
+        {
+          "key": "B",
+          "text": "retorted",
+          "translate": "反驳"
+        },
+        {
+          "key": "C",
+          "text": "soothed",
+          "translate": "安慰；缓和"
+        },
+        {
+          "key": "D",
+          "text": "perplexed",
+          "translate": "使困惑"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "13-087",
+      "type": "短语与搭配",
+      "question": "It's not easy for him to accept the decision, but he is finally at _______ with the reality.",
+      "options": [
+        {
+          "key": "A",
+          "text": "serenity",
+          "translate": "宁静"
+        },
+        {
+          "key": "B",
+          "text": "calmness",
+          "translate": "平静；镇定"
+        },
+        {
+          "key": "C",
+          "text": "peace",
+          "translate": "平静；和平"
+        },
+        {
+          "key": "D",
+          "text": "silence",
+          "translate": "沉默"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-088",
+      "type": "近义词",
+      "question": "Our product's selling price experienced a 10% [plunge] in the past two weeks.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sharp increase",
+          "translate": "急剧上升"
+        },
+        {
+          "key": "B",
+          "text": "sharp decrease",
+          "translate": "急剧下降"
+        },
+        {
+          "key": "C",
+          "text": "obvious fluctuation",
+          "translate": "明显波动"
+        },
+        {
+          "key": "D",
+          "text": "obvious change",
+          "translate": "明显变化"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "13-089",
+      "type": "近义词",
+      "question": "You do not need a thorough change, but you will need to [refine] some of your teaching methods.",
+      "options": [
+        {
+          "key": "A",
+          "text": "implement",
+          "translate": "实施；工具"
+        },
+        {
+          "key": "B",
+          "text": "alter",
+          "translate": "改变"
+        },
+        {
+          "key": "C",
+          "text": "improve",
+          "translate": "改进"
+        },
+        {
+          "key": "D",
+          "text": "apply",
+          "translate": "应用；申请"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "13-090",
+      "type": "短语与搭配",
+      "question": "The bad weather has eventually ________ back the launching of Mars spacecraft by several weeks.",
+      "options": [
+        {
+          "key": "A",
+          "text": "set",
+          "translate": "设置；使处于；阻碍"
+        },
+        {
+          "key": "B",
+          "text": "drew",
+          "translate": "拉；画；吸引"
+        },
+        {
+          "key": "C",
+          "text": "kept",
+          "translate": "保持；扣留"
+        },
+        {
+          "key": "D",
+          "text": "taken",
+          "translate": "拿走；占用"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-001",
+      "type": "构词与词性",
+      "question": "Our residents complain that ________ workers have threatened to take already scarce jobs in this city.",
+      "options": [
+        {
+          "key": "A",
+          "text": "immigrating",
+          "translate": "移民进入的；迁入的"
+        },
+        {
+          "key": "B",
+          "text": "migrant",
+          "translate": "迁徙者；流动人口"
+        },
+        {
+          "key": "C",
+          "text": "migration",
+          "translate": "迁移；移民"
+        },
+        {
+          "key": "D",
+          "text": "emigrant",
+          "translate": "移民出境者"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-002",
+      "type": "构词与词性",
+      "question": "The navies of the two countries have _______ maritime operations in the western areas of the Ocean.",
+      "options": [
+        {
+          "key": "A",
+          "text": "conductive",
+          "translate": "有传导性的"
+        },
+        {
+          "key": "B",
+          "text": "conducted",
+          "translate": "进行；实施"
+        },
+        {
+          "key": "C",
+          "text": "conductions",
+          "translate": "传导"
+        },
+        {
+          "key": "D",
+          "text": "conductors",
+          "translate": "导体；指挥"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-003",
+      "type": "构词与词性",
+      "question": "Excessive work and insufficient rest could lead to an unhealthy lifestyle, with subsequent _______ of the immune system.",
+      "options": [
+        {
+          "key": "A",
+          "text": "depression",
+          "translate": "抑郁；萧条"
+        },
+        {
+          "key": "B",
+          "text": "oppression",
+          "translate": "压迫"
+        },
+        {
+          "key": "C",
+          "text": "suppression",
+          "translate": "抑制；压制"
+        },
+        {
+          "key": "D",
+          "text": "impression",
+          "translate": "印象"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-004",
+      "type": "构词与词性",
+      "question": "I have kept this old watch for _______ reasons since I don't need it for practical purposes. It was a gift from my mother when I graduated from high school.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sensory",
+          "translate": "感官的"
+        },
+        {
+          "key": "B",
+          "text": "sensation",
+          "translate": "感觉；轰动"
+        },
+        {
+          "key": "C",
+          "text": "sentimental",
+          "translate": "多愁善感的；情感上的"
+        },
+        {
+          "key": "D",
+          "text": "sentiment",
+          "translate": "情感；观点"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-005",
+      "type": "构词与词性",
+      "question": "According to the university regulations, students may be granted an _____ from some classes in the curriculum for different reasons.",
+      "options": [
+        {
+          "key": "A",
+          "text": "exception",
+          "translate": "例外"
+        },
+        {
+          "key": "B",
+          "text": "exemption",
+          "translate": "豁免"
+        },
+        {
+          "key": "C",
+          "text": "exertion",
+          "translate": "努力；用力"
+        },
+        {
+          "key": "D",
+          "text": "execution",
+          "translate": "执行；处决"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-006",
+      "type": "近义词",
+      "question": "Chinese sun-protection market is surging along with the increasing consumer demand among people who are now more ______ of the negative impacts of ultraviolet rays.",
+      "options": [
+        {
+          "key": "A",
+          "text": "critical",
+          "translate": "关键的；批判的"
+        },
+        {
+          "key": "B",
+          "text": "conscious",
+          "translate": "意识到的；有知觉的"
+        },
+        {
+          "key": "C",
+          "text": "confident",
+          "translate": "自信的"
+        },
+        {
+          "key": "D",
+          "text": "curious",
+          "translate": "好奇的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-007",
+      "type": "短语与搭配",
+      "question": "The witness was pressured to cover for the defendant's whereabouts on the night when the little girl was killed, but he refused to lie ______ oath.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "under",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-008",
+      "type": "短语与搭配",
+      "question": "No one can make great achievements ________ through lots of hardships and mistakes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "except",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "given",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "after",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "during",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-009",
+      "type": "短语与搭配",
+      "question": "The board of directors disapproved _______ the proposed budget cuts, citing potential negative impacts on employee morale and overall company performance.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "of",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "about",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "against",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-010",
+      "type": "短语与搭配",
+      "question": "The twin sisters are so similar that one is often mistaken ________ the other even by their grandparents.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "towards",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "by",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-011",
+      "type": "近义词",
+      "question": "The scientist is [doubtful] about the new theory, questioning its validity and trying to find more evidence.",
+      "options": [
+        {
+          "key": "A",
+          "text": "scornful",
+          "translate": "轻蔑的"
+        },
+        {
+          "key": "B",
+          "text": "superstitious",
+          "translate": "迷信的"
+        },
+        {
+          "key": "C",
+          "text": "sarcastic",
+          "translate": "讽刺的"
+        },
+        {
+          "key": "D",
+          "text": "sceptical",
+          "translate": "怀疑的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-012",
+      "type": "近义词",
+      "question": "The report shows that the Supreme Court has [overturned] more than 300 cases over the past 200 years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cut down",
+          "translate": "削减；砍倒"
+        },
+        {
+          "key": "B",
+          "text": "knocked over",
+          "translate": "撞倒"
+        },
+        {
+          "key": "C",
+          "text": "passed on",
+          "translate": "传递；去世"
+        },
+        {
+          "key": "D",
+          "text": "ruled against",
+          "translate": "作出不利裁决；推翻"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-013",
+      "type": "近义词",
+      "question": "The dancing during the long break will make a pleasant [diversion] for students..",
+      "options": [
+        {
+          "key": "A",
+          "text": "branch",
+          "translate": "分支；树枝"
+        },
+        {
+          "key": "B",
+          "text": "separation",
+          "translate": "分离"
+        },
+        {
+          "key": "C",
+          "text": "switch",
+          "translate": "转换"
+        },
+        {
+          "key": "D",
+          "text": "relaxation",
+          "translate": "放松；消遣"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-014",
+      "type": "近义词",
+      "question": "Thousands of people were rescued as they had been [evacuated] from the town shortly before the natural disaster.",
+      "options": [
+        {
+          "key": "A",
+          "text": "deserted",
+          "translate": "被遗弃的"
+        },
+        {
+          "key": "B",
+          "text": "abandoned",
+          "translate": "被遗弃的"
+        },
+        {
+          "key": "C",
+          "text": "replaced",
+          "translate": "替换"
+        },
+        {
+          "key": "D",
+          "text": "withdrawn",
+          "translate": "撤离的；撤回的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-015",
+      "type": "短语与搭配",
+      "question": "Even though the young man is 20 years old, he is still [tied to his mother’s apron strings].",
+      "options": [
+        {
+          "key": "A",
+          "text": "dependent on his mom",
+          "translate": "依赖母亲"
+        },
+        {
+          "key": "B",
+          "text": "attached to his mom",
+          "translate": "依恋母亲"
+        },
+        {
+          "key": "C",
+          "text": "rebellious against his mom",
+          "translate": "反抗母亲"
+        },
+        {
+          "key": "D",
+          "text": "similar to his mom",
+          "translate": "与母亲相似"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-016",
+      "type": "构词与词性",
+      "question": "Fiona looked quite stunning, wearing a white silk blouse which ________ her olive skin perfectly.",
+      "options": [
+        {
+          "key": "A",
+          "text": "completed",
+          "translate": "完成了的"
+        },
+        {
+          "key": "B",
+          "text": "complimented",
+          "translate": "称赞"
+        },
+        {
+          "key": "C",
+          "text": "complicated",
+          "translate": "复杂化；复杂的"
+        },
+        {
+          "key": "D",
+          "text": "complemented",
+          "translate": "补足；使相配"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-017",
+      "type": "构词与词性",
+      "question": "Doing farm work is quite painful for them in summer vacation. _________, they are sometimes assigned schoolwork they find distasteful.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Likely",
+          "translate": "可能地"
+        },
+        {
+          "key": "B",
+          "text": "Likewise",
+          "translate": "同样地；也"
+        },
+        {
+          "key": "C",
+          "text": "Alike",
+          "translate": "相似地；同样地"
+        },
+        {
+          "key": "D",
+          "text": "Unlikely",
+          "translate": "不可能地"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-018",
+      "type": "构词与词性",
+      "question": "The parents were devastated when they found their rebellious son had participated in ______ activities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "explicit",
+          "translate": "明确的；露骨的"
+        },
+        {
+          "key": "B",
+          "text": "implicit",
+          "translate": "含蓄的；暗示的"
+        },
+        {
+          "key": "C",
+          "text": "elicit",
+          "translate": "引出；诱出"
+        },
+        {
+          "key": "D",
+          "text": "illicit",
+          "translate": "非法的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-019",
+      "type": "构词与词性",
+      "question": "The sunrise seen from the top of the mountain is a tremendous _______, which attracts tens of thousands of visitors from around the world.",
+      "options": [
+        {
+          "key": "A",
+          "text": "spectrum",
+          "translate": "范围；光谱"
+        },
+        {
+          "key": "B",
+          "text": "spectator",
+          "translate": "观众"
+        },
+        {
+          "key": "C",
+          "text": "spectacular",
+          "translate": "壮观的"
+        },
+        {
+          "key": "D",
+          "text": "spectacle",
+          "translate": "壮观景象"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-020",
+      "type": "构词与词性",
+      "question": "Though Julie is 50 pounds overweight she is still __________to the temptation of eating junk food.",
+      "options": [
+        {
+          "key": "A",
+          "text": "suspected",
+          "translate": "怀疑；被怀疑的"
+        },
+        {
+          "key": "B",
+          "text": "suspicious",
+          "translate": "怀疑的"
+        },
+        {
+          "key": "C",
+          "text": "susceptible",
+          "translate": "易受影响的；易患的"
+        },
+        {
+          "key": "D",
+          "text": "suspectable",
+          "translate": "可怀疑的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-021",
+      "type": "短语与搭配",
+      "question": "The article argues that the current obsession _____ exam results is actually harming the education of our children.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "of",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "with",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-022",
+      "type": "短语与搭配",
+      "question": "As the disease killed more and more villagers, the doctors had to find the cure, ______ of the cost and barriers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "instead",
+          "translate": "相反；代替"
+        },
+        {
+          "key": "B",
+          "text": "perspective",
+          "translate": "视角；观点"
+        },
+        {
+          "key": "C",
+          "text": "irrespective",
+          "translate": "不顾；无关的"
+        },
+        {
+          "key": "D",
+          "text": "regard",
+          "translate": "认为；方面"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-023",
+      "type": "短语与搭配",
+      "question": "A political clash _______ the two parties happened and quickly developed into open conflict.",
+      "options": [
+        {
+          "key": "A",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "between",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "on",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-024",
+      "type": "短语与搭配",
+      "question": "We will ________ to strict sales ethics as usual, with none of the disturbing phone calls and text messages.",
+      "options": [
+        {
+          "key": "A",
+          "text": "adhere",
+          "translate": "遵守；坚持"
+        },
+        {
+          "key": "B",
+          "text": "resign",
+          "translate": "辞职"
+        },
+        {
+          "key": "C",
+          "text": "adjust",
+          "translate": "调整"
+        },
+        {
+          "key": "D",
+          "text": "respond",
+          "translate": "回应"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-025",
+      "type": "短语与搭配",
+      "question": "_________ retrospect, I think I should have been more hardworking to make more academic achievements.",
+      "options": [
+        {
+          "key": "A",
+          "text": "For",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "At",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "In",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "To",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-026",
+      "type": "近义词",
+      "question": "University officials deny that the [pending] resignation of the president is related to the financial disaster.",
+      "options": [
+        {
+          "key": "A",
+          "text": "eminent",
+          "translate": "杰出的"
+        },
+        {
+          "key": "B",
+          "text": "imminent",
+          "translate": "即将发生的"
+        },
+        {
+          "key": "C",
+          "text": "imperative",
+          "translate": "迫切的；命令式的"
+        },
+        {
+          "key": "D",
+          "text": "operative",
+          "translate": "有效的；手术的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-027",
+      "type": "近义词",
+      "question": "Sam was able to [mingle] with other students at the party, discussing with them about a variety of things like politics.",
+      "options": [
+        {
+          "key": "A",
+          "text": "socialize",
+          "translate": "社交；交往"
+        },
+        {
+          "key": "B",
+          "text": "reconcile",
+          "translate": "和解；调和"
+        },
+        {
+          "key": "C",
+          "text": "combine",
+          "translate": "结合"
+        },
+        {
+          "key": "D",
+          "text": "involve",
+          "translate": "涉及；使参与"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-028",
+      "type": "近义词",
+      "question": "There are a large number of entertainment facilities in the [vicinity] of your holiday accommodation or in the resort area generally.",
+      "options": [
+        {
+          "key": "A",
+          "text": "proximity",
+          "translate": "接近；邻近"
+        },
+        {
+          "key": "B",
+          "text": "margin",
+          "translate": "边缘；差额"
+        },
+        {
+          "key": "C",
+          "text": "affiliate",
+          "translate": "附属机构；关联者"
+        },
+        {
+          "key": "D",
+          "text": "venue",
+          "translate": "场地"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-029",
+      "type": "近义词",
+      "question": "As a young scientist, the only [ladder] to assure success is to be realistic and work hard.",
+      "options": [
+        {
+          "key": "A",
+          "text": "means",
+          "translate": "方法；手段"
+        },
+        {
+          "key": "B",
+          "text": "destination",
+          "translate": "目的地"
+        },
+        {
+          "key": "C",
+          "text": "media",
+          "translate": "媒介；媒体"
+        },
+        {
+          "key": "D",
+          "text": "resource",
+          "translate": "资源"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-030",
+      "type": "近义词",
+      "question": "It is one of the most important and valuable abilities to [regulate] your emotion in the face of difficulty.",
+      "options": [
+        {
+          "key": "A",
+          "text": "operate",
+          "translate": "操作；运转"
+        },
+        {
+          "key": "B",
+          "text": "manage",
+          "translate": "管理；控制"
+        },
+        {
+          "key": "C",
+          "text": "organize",
+          "translate": "组织"
+        },
+        {
+          "key": "D",
+          "text": "address",
+          "translate": "处理；解决"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-031",
+      "type": "构词与词性",
+      "question": "Charging high fees, the nursing home has a ___________ to provide the best possible care for the old people.",
+      "options": [
+        {
+          "key": "A",
+          "text": "command",
+          "translate": "命令；掌握"
+        },
+        {
+          "key": "B",
+          "text": "commitment",
+          "translate": "承诺；投入"
+        },
+        {
+          "key": "C",
+          "text": "commodity",
+          "translate": "商品"
+        },
+        {
+          "key": "D",
+          "text": "commission",
+          "translate": "委员会；佣金"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-032",
+      "type": "构词与词性",
+      "question": "We should consider the possible harm generated by AI tools and take measures to _______ any negative effects",
+      "options": [
+        {
+          "key": "A",
+          "text": "act",
+          "translate": "行动；起作用"
+        },
+        {
+          "key": "B",
+          "text": "interact",
+          "translate": "互动；相互作用"
+        },
+        {
+          "key": "C",
+          "text": "counteract",
+          "translate": "抵消；抵制"
+        },
+        {
+          "key": "D",
+          "text": "enact",
+          "translate": "颁布；制定"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-033",
+      "type": "构词与词性",
+      "question": "Today, what we need our education system to do is a _________ change that has never been so different and far-reaching in our history.",
+      "options": [
+        {
+          "key": "A",
+          "text": "radial",
+          "translate": "放射状的"
+        },
+        {
+          "key": "B",
+          "text": "radical",
+          "translate": "根本的；激进的"
+        },
+        {
+          "key": "C",
+          "text": "rational",
+          "translate": "理性的"
+        },
+        {
+          "key": "D",
+          "text": "racial",
+          "translate": "种族的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-034",
+      "type": "构词与词性",
+      "question": "The award was established in the last decade as a special distinction for ______ scholars in this field.",
+      "options": [
+        {
+          "key": "A",
+          "text": "imminent",
+          "translate": "即将发生的"
+        },
+        {
+          "key": "B",
+          "text": "eminent",
+          "translate": "杰出的"
+        },
+        {
+          "key": "C",
+          "text": "immigrant",
+          "translate": "移民入境者"
+        },
+        {
+          "key": "D",
+          "text": "emitting",
+          "translate": "发出；排放"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-035",
+      "type": "构词与词性",
+      "question": "Currently, the priority for our department is to ________ the customer's confidence in our product.",
+      "options": [
+        {
+          "key": "A",
+          "text": "contain",
+          "translate": "包含；控制"
+        },
+        {
+          "key": "B",
+          "text": "attain",
+          "translate": "获得；达到"
+        },
+        {
+          "key": "C",
+          "text": "detain",
+          "translate": "拘留"
+        },
+        {
+          "key": "D",
+          "text": "maintain",
+          "translate": "维持；保持"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-036",
+      "type": "短语与搭配",
+      "question": "Most students would actually relate to John, who admitted to having nodded off ______ the professor's boring lecture.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in the sense of",
+          "translate": "在……意义上"
+        },
+        {
+          "key": "B",
+          "text": "in the midst of",
+          "translate": "在……中间；正当……时"
+        },
+        {
+          "key": "C",
+          "text": "in spite of",
+          "translate": "尽管"
+        },
+        {
+          "key": "D",
+          "text": "in favor of",
+          "translate": "支持；赞成"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-037",
+      "type": "短语与搭配",
+      "question": "For many office workers, movie watching is a good outlet _______ their pressure.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "from",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "against",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-038",
+      "type": "短语与搭配",
+      "question": "Nowadays, you don't have to queue _________ in the shops, as you can buy almost any product with just a few clicks of your mouse.",
+      "options": [
+        {
+          "key": "A",
+          "text": "up",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "along",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "out",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "on",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-039",
+      "type": "短语与搭配",
+      "question": "The manager suggests it should become a custom to give employees regular feedback ____________ their work.",
+      "options": [
+        {
+          "key": "A",
+          "text": "from",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "against",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-040",
+      "type": "短语与搭配",
+      "question": "The government was planning to build a multi-deck parking structure adjacent ________ the hospital.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "against",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "from",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-041",
+      "type": "近义词",
+      "question": "The [brochure] she takes from the tourist center offers a wide choice of hotels, apartments and holiday homes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "photocopy",
+          "translate": "复印件"
+        },
+        {
+          "key": "B",
+          "text": "magazine",
+          "translate": "杂志"
+        },
+        {
+          "key": "C",
+          "text": "newsletter",
+          "translate": "简报"
+        },
+        {
+          "key": "D",
+          "text": "leaflet",
+          "translate": "传单；小册子"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-042",
+      "type": "近义词",
+      "question": "We should try to know the negative [connotations] of the events.",
+      "options": [
+        {
+          "key": "A",
+          "text": "bias",
+          "translate": "偏见"
+        },
+        {
+          "key": "B",
+          "text": "implication",
+          "translate": "含义；暗示"
+        },
+        {
+          "key": "C",
+          "text": "connection",
+          "translate": "联系"
+        },
+        {
+          "key": "D",
+          "text": "significance",
+          "translate": "意义；重要性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-043",
+      "type": "近义词",
+      "question": "The celebrity couple is making the most [elaborate] preparations for their wedding in the 18th-century castle.",
+      "options": [
+        {
+          "key": "A",
+          "text": "expensive",
+          "translate": "昂贵的"
+        },
+        {
+          "key": "B",
+          "text": "extinct",
+          "translate": "灭绝的"
+        },
+        {
+          "key": "C",
+          "text": "exquisite",
+          "translate": "精美的；精致的"
+        },
+        {
+          "key": "D",
+          "text": "exotic",
+          "translate": "异国情调的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-044",
+      "type": "近义词",
+      "question": "This machine has a [flexible] and user-friendly operation system convenient for young and advanced users alike.",
+      "options": [
+        {
+          "key": "A",
+          "text": "bendable",
+          "translate": "可弯曲的"
+        },
+        {
+          "key": "B",
+          "text": "comfortable",
+          "translate": "舒适的"
+        },
+        {
+          "key": "C",
+          "text": "adaptable",
+          "translate": "适应性强的"
+        },
+        {
+          "key": "D",
+          "text": "fashionable",
+          "translate": "时髦的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-045",
+      "type": "近义词",
+      "question": "The family photo she cherished for ten years occupied the most [prominent] place in her living room.",
+      "options": [
+        {
+          "key": "A",
+          "text": "outstanding",
+          "translate": "杰出的；突出的"
+        },
+        {
+          "key": "B",
+          "text": "noticeable",
+          "translate": "显眼的；明显的"
+        },
+        {
+          "key": "C",
+          "text": "secret",
+          "translate": "秘密的"
+        },
+        {
+          "key": "D",
+          "text": "sacred",
+          "translate": "神圣的"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-046",
+      "type": "短语与搭配",
+      "question": "A few short chapters are _______ to specific aspects of university life in the book.",
+      "options": [
+        {
+          "key": "A",
+          "text": "dedicational",
+          "translate": "奉献的"
+        },
+        {
+          "key": "B",
+          "text": "dedicative",
+          "translate": "奉献性的"
+        },
+        {
+          "key": "C",
+          "text": "dedicating",
+          "translate": "奉献；致力于"
+        },
+        {
+          "key": "D",
+          "text": "dedicated",
+          "translate": "致力于的；专用的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-047",
+      "type": "构词与词性",
+      "question": "This meeting participant approaches the international problem from a completely different ________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "perceptive",
+          "translate": "有洞察力的"
+        },
+        {
+          "key": "B",
+          "text": "perspective",
+          "translate": "视角；观点"
+        },
+        {
+          "key": "C",
+          "text": "prospective",
+          "translate": "预期的；未来的"
+        },
+        {
+          "key": "D",
+          "text": "prospect",
+          "translate": "前景；可能性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-048",
+      "type": "短语与搭配",
+      "question": "The new technology is all very cool, though some experts are likely to _________ concerns that it can invade privacy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "rise",
+          "translate": "上升"
+        },
+        {
+          "key": "B",
+          "text": "raise",
+          "translate": "提出；提高"
+        },
+        {
+          "key": "C",
+          "text": "raid",
+          "translate": "突袭"
+        },
+        {
+          "key": "D",
+          "text": "rack",
+          "translate": "架子；折磨"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-049",
+      "type": "构词与词性",
+      "question": "Standing on the top of the hill, the climbers could see a(n) ______ city skyline against the setting sun, creating a picturesque view.",
+      "options": [
+        {
+          "key": "A",
+          "text": "resistant",
+          "translate": "抵抗的"
+        },
+        {
+          "key": "B",
+          "text": "instant",
+          "translate": "即时的；瞬间"
+        },
+        {
+          "key": "C",
+          "text": "distant",
+          "translate": "遥远的"
+        },
+        {
+          "key": "D",
+          "text": "constant",
+          "translate": "持续的；恒定的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-050",
+      "type": "构词与词性",
+      "question": "This herbal spray can____________ the mosquitoes and keep them at bay, so it is always a hot seller.",
+      "options": [
+        {
+          "key": "A",
+          "text": "propel",
+          "translate": "推进"
+        },
+        {
+          "key": "B",
+          "text": "compel",
+          "translate": "迫使"
+        },
+        {
+          "key": "C",
+          "text": "expel",
+          "translate": "驱逐"
+        },
+        {
+          "key": "D",
+          "text": "repel",
+          "translate": "驱赶；排斥"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-051",
+      "type": "短语与搭配",
+      "question": "Once _________ sail the 300 passengers found themselves crowded into a substandard cruise ship.",
+      "options": [
+        {
+          "key": "A",
+          "text": "under",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "through",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "via",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "by",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-052",
+      "type": "短语与搭配",
+      "question": "The factory was closed for failing to comply ______ government safety rules in the past four years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "by",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "with",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-053",
+      "type": "短语与搭配",
+      "question": "There is still an opportunity for our team to win the game, only if all of us can _______ the courage to take it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cheer up",
+          "translate": "振作起来"
+        },
+        {
+          "key": "B",
+          "text": "tear up",
+          "translate": "撕碎"
+        },
+        {
+          "key": "C",
+          "text": "summon up",
+          "translate": "鼓起；唤起"
+        },
+        {
+          "key": "D",
+          "text": "clean up",
+          "translate": "清理"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-054",
+      "type": "短语与搭配",
+      "question": "The country's economy is currently _______ deficit, with government expenditures exceeding its revenue.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "under",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "below",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "of",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-055",
+      "type": "短语与搭配",
+      "question": "They are worried that this problem will linger ______ for a long time unless both sides are willing to talk and make peace.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "away",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "around",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-056",
+      "type": "近义词",
+      "question": "This project shows David has the brain and ability to [graduate] from a common worker to a high official in the company.",
+      "options": [
+        {
+          "key": "A",
+          "text": "leave campus",
+          "translate": "离开校园"
+        },
+        {
+          "key": "B",
+          "text": "finish university studies",
+          "translate": "完成大学学业"
+        },
+        {
+          "key": "C",
+          "text": "train himself",
+          "translate": "训练自己"
+        },
+        {
+          "key": "D",
+          "text": "change himself",
+          "translate": "改变自己"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-057",
+      "type": "近义词",
+      "question": "Mao Dun Literature Prize is one of the most [prestigious] literary awards in China.",
+      "options": [
+        {
+          "key": "A",
+          "text": "reputable",
+          "translate": "有声望的"
+        },
+        {
+          "key": "B",
+          "text": "notorious",
+          "translate": "臭名昭著的"
+        },
+        {
+          "key": "C",
+          "text": "remarkable",
+          "translate": "显著的；非凡的"
+        },
+        {
+          "key": "D",
+          "text": "glorious",
+          "translate": "光荣的；壮丽的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-058",
+      "type": "短语与搭配",
+      "question": "The experienced detective was surprised that the suspect left his gun [in plain sight].",
+      "options": [
+        {
+          "key": "A",
+          "text": "easy to be noticed",
+          "translate": "容易被注意到"
+        },
+        {
+          "key": "B",
+          "text": "easy to be used",
+          "translate": "容易被使用"
+        },
+        {
+          "key": "C",
+          "text": "hidden in a dark place",
+          "translate": "藏在暗处"
+        },
+        {
+          "key": "D",
+          "text": "hidden in a proper place",
+          "translate": "藏在合适位置"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-059",
+      "type": "近义词",
+      "question": "The local people tried [cultivating] the special beans brought from the western part of the country.",
+      "options": [
+        {
+          "key": "A",
+          "text": "nurturing",
+          "translate": "培育；养育"
+        },
+        {
+          "key": "B",
+          "text": "accumulating",
+          "translate": "积累"
+        },
+        {
+          "key": "C",
+          "text": "generating",
+          "translate": "产生；生成中"
+        },
+        {
+          "key": "D",
+          "text": "processing",
+          "translate": "处理；加工"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-060",
+      "type": "短语与搭配",
+      "question": "After completing the renovation, they were left with a large amount of construction waste to be taken care of, so they hired a company to [handle its disposal] properly.",
+      "options": [
+        {
+          "key": "A",
+          "text": "make use of the resources",
+          "translate": "利用资源"
+        },
+        {
+          "key": "B",
+          "text": "evaluate the value",
+          "translate": "评估价值"
+        },
+        {
+          "key": "C",
+          "text": "get rid of the waste",
+          "translate": "处理掉废弃物"
+        },
+        {
+          "key": "D",
+          "text": "rebalance the budget",
+          "translate": "重新平衡预算"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-061",
+      "type": "短语与搭配",
+      "question": "The company has taken some measures to increase its ability to ___________ more income.",
+      "options": [
+        {
+          "key": "A",
+          "text": "separate",
+          "translate": "分离"
+        },
+        {
+          "key": "B",
+          "text": "generate",
+          "translate": "产生；生成"
+        },
+        {
+          "key": "C",
+          "text": "accelerate",
+          "translate": "加速"
+        },
+        {
+          "key": "D",
+          "text": "operate",
+          "translate": "操作；运转"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-062",
+      "type": "近义词",
+      "question": "This soccer player has made a _________ recovery considering most other players would have been ruled out for the rest of the season.",
+      "options": [
+        {
+          "key": "A",
+          "text": "remarkable",
+          "translate": "显著的；非凡的"
+        },
+        {
+          "key": "B",
+          "text": "renewable",
+          "translate": "可再生的"
+        },
+        {
+          "key": "C",
+          "text": "reparable",
+          "translate": "可修复的"
+        },
+        {
+          "key": "D",
+          "text": "reliable",
+          "translate": "可靠的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-063",
+      "type": "短语与搭配",
+      "question": "In general, every household and every firm are motivated to _______ the value associated with the resources and goods they control.",
+      "options": [
+        {
+          "key": "A",
+          "text": "maximize",
+          "translate": "最大化"
+        },
+        {
+          "key": "B",
+          "text": "decentralize",
+          "translate": "分散权力"
+        },
+        {
+          "key": "C",
+          "text": "privatize",
+          "translate": "私有化"
+        },
+        {
+          "key": "D",
+          "text": "victimize",
+          "translate": "使受害"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-064",
+      "type": "近义词",
+      "question": "This type of snake can produce the most _______ poison known to us from the entire animal world. One bite from it has enough poison to kill 100 adult people.",
+      "options": [
+        {
+          "key": "A",
+          "text": "patent",
+          "translate": "专利；明显的"
+        },
+        {
+          "key": "B",
+          "text": "potent",
+          "translate": "强效的；有力的"
+        },
+        {
+          "key": "C",
+          "text": "patient",
+          "translate": "病人；耐心的"
+        },
+        {
+          "key": "D",
+          "text": "petition",
+          "translate": "请愿；申请"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-065",
+      "type": "短语与搭配",
+      "question": "According to the schedule, the competition will be _____________by two short vow speeches made by the representatives of judges and contestants.",
+      "options": [
+        {
+          "key": "A",
+          "text": "preceded",
+          "translate": "在……之前"
+        },
+        {
+          "key": "B",
+          "text": "conceded",
+          "translate": "让步；承认"
+        },
+        {
+          "key": "C",
+          "text": "processed",
+          "translate": "处理；加工"
+        },
+        {
+          "key": "D",
+          "text": "recessed",
+          "translate": "休会；凹进的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-066",
+      "type": "短语与搭配",
+      "question": "The rescuing team that the government organized had to call _______ the search due to worsening weather.",
+      "options": [
+        {
+          "key": "A",
+          "text": "out",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "up",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "off",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "on",
+          "translate": ""
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-067",
+      "type": "短语与搭配",
+      "question": "The new regulations were implemented in correspondence _______ the recommendations provided by the expert panel.",
+      "options": [
+        {
+          "key": "A",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "to",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "of",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "between",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-068",
+      "type": "短语与搭配",
+      "question": "A teacher's job now is much more than to just impart knowledge about science and the humanities _____ students.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "with",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "to",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-069",
+      "type": "短语与搭配",
+      "question": "The final result of the election shows 90 percent in _____________ of the new president, compared to 10 percent against.",
+      "options": [
+        {
+          "key": "A",
+          "text": "case",
+          "translate": "情况；案例"
+        },
+        {
+          "key": "B",
+          "text": "charge",
+          "translate": "收费；指控；负责"
+        },
+        {
+          "key": "C",
+          "text": "favor",
+          "translate": "支持；赞成"
+        },
+        {
+          "key": "D",
+          "text": "face",
+          "translate": "脸；面对"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-070",
+      "type": "短语与搭配",
+      "question": "The testing sample, involving 400 sentences each of which contains at least one English name, is extracted _______ from a huge language database.",
+      "options": [
+        {
+          "key": "A",
+          "text": "at random",
+          "translate": "随机地"
+        },
+        {
+          "key": "B",
+          "text": "by chance",
+          "translate": "偶然地"
+        },
+        {
+          "key": "C",
+          "text": "out of order",
+          "translate": "顺序错乱；故障"
+        },
+        {
+          "key": "D",
+          "text": "on purpose",
+          "translate": "故意地"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-071",
+      "type": "近义词",
+      "question": "The speech given by the key speaker clearly [provoked] public awareness and social concern to these school kids.",
+      "options": [
+        {
+          "key": "A",
+          "text": "evolved",
+          "translate": "演变；进化"
+        },
+        {
+          "key": "B",
+          "text": "revolved",
+          "translate": "旋转；围绕"
+        },
+        {
+          "key": "C",
+          "text": "evoked",
+          "translate": "唤起；引发"
+        },
+        {
+          "key": "D",
+          "text": "revoked",
+          "translate": "撤销"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-072",
+      "type": "近义词",
+      "question": "Although the three levels of the coursebooks are written by different authors, they go well as a [coherent] whole.",
+      "options": [
+        {
+          "key": "A",
+          "text": "well-organized",
+          "translate": "组织良好的；连贯的"
+        },
+        {
+          "key": "B",
+          "text": "complete",
+          "translate": "完整的；完成"
+        },
+        {
+          "key": "C",
+          "text": "relevant",
+          "translate": "相关的"
+        },
+        {
+          "key": "D",
+          "text": "cooperative",
+          "translate": "合作的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-073",
+      "type": "近义词",
+      "question": "I hate to be [blunt] , Frank, but your girlfriend seems to be quite insensitive to your feelings.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tight-mouthed",
+          "translate": "守口如瓶的"
+        },
+        {
+          "key": "B",
+          "text": "sharp-eyed",
+          "translate": "目光敏锐的"
+        },
+        {
+          "key": "C",
+          "text": "straightforward",
+          "translate": "坦率的；直接的"
+        },
+        {
+          "key": "D",
+          "text": "carefree",
+          "translate": "无忧无虑的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-074",
+      "type": "近义词",
+      "question": "Professors should also try to provide necessary support for students who lacked [confidence] about belonging at such a top institution.",
+      "options": [
+        {
+          "key": "A",
+          "text": "insurance",
+          "translate": "保险"
+        },
+        {
+          "key": "B",
+          "text": "secret",
+          "translate": "秘密的"
+        },
+        {
+          "key": "C",
+          "text": "progress",
+          "translate": "进步"
+        },
+        {
+          "key": "D",
+          "text": "belief",
+          "translate": "信念；相信"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-075",
+      "type": "短语与搭配",
+      "question": "After an absence of nearly ten years, the singer is once again [in the spotlight], mainly due to her role in a movie this year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "getting wide acknowledgement",
+          "translate": "获得广泛认可"
+        },
+        {
+          "key": "B",
+          "text": "catching public attention",
+          "translate": "引起公众关注"
+        },
+        {
+          "key": "C",
+          "text": "receiving more assistance",
+          "translate": "获得更多帮助"
+        },
+        {
+          "key": "D",
+          "text": "suffering heavy losses",
+          "translate": "遭受重大损失"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-076",
+      "type": "构词与词性",
+      "question": "If you want to cite someone’s remarks as expert testimony, make sure it is from a ________ source.",
+      "options": [
+        {
+          "key": "A",
+          "text": "credible",
+          "translate": "可信的"
+        },
+        {
+          "key": "B",
+          "text": "credit",
+          "translate": "信用；学分"
+        },
+        {
+          "key": "C",
+          "text": "credibility",
+          "translate": "可信度"
+        },
+        {
+          "key": "D",
+          "text": "creditable",
+          "translate": "值得称赞的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-077",
+      "type": "构词与词性",
+      "question": "When travelling around China, you will find that people speak the same language, Chinese, although in very different _________ dialects.",
+      "options": [
+        {
+          "key": "A",
+          "text": "relative",
+          "translate": "相对的；亲属"
+        },
+        {
+          "key": "B",
+          "text": "relevant",
+          "translate": "相关的"
+        },
+        {
+          "key": "C",
+          "text": "regional",
+          "translate": "地区的"
+        },
+        {
+          "key": "D",
+          "text": "religious",
+          "translate": "宗教的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-078",
+      "type": "近义词",
+      "question": "For a moment I was blinded by the _____ of headlights coming towards me.",
+      "options": [
+        {
+          "key": "A",
+          "text": "glare",
+          "translate": "刺眼强光；怒视"
+        },
+        {
+          "key": "B",
+          "text": "gleam",
+          "translate": "微光"
+        },
+        {
+          "key": "C",
+          "text": "glimmer",
+          "translate": "微弱闪光"
+        },
+        {
+          "key": "D",
+          "text": "glitter",
+          "translate": "闪光"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-079",
+      "type": "构词与词性",
+      "question": "The new interactive learning platform provides a highly ______ experience for students, offering engaging content that enhances their understanding and knowledge in various subjects.",
+      "options": [
+        {
+          "key": "A",
+          "text": "inductive",
+          "translate": "归纳的"
+        },
+        {
+          "key": "B",
+          "text": "reductional",
+          "translate": "缩减的"
+        },
+        {
+          "key": "C",
+          "text": "deductive",
+          "translate": "演绎的"
+        },
+        {
+          "key": "D",
+          "text": "educational",
+          "translate": "教育性的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-080",
+      "type": "构词与词性",
+      "question": "Let's warm up by placing hands on shoulders and move elbows up, back, and down, in a _______ motion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "circus",
+          "translate": "马戏团"
+        },
+        {
+          "key": "B",
+          "text": "circuit",
+          "translate": "回路；巡回"
+        },
+        {
+          "key": "C",
+          "text": "circulate",
+          "translate": "循环；流通"
+        },
+        {
+          "key": "D",
+          "text": "circular",
+          "translate": "圆形的；循环的"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-081",
+      "type": "短语与搭配",
+      "question": "After graduation, John rent a small apartment for its proximity ___________ his workplace.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "at",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "to",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-082",
+      "type": "短语与搭配",
+      "question": "In _________ of what you think about him personally, his reformations have been proved to be effective.",
+      "options": [
+        {
+          "key": "A",
+          "text": "view",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "spite",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "case",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "terms",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-083",
+      "type": "短语与搭配",
+      "question": "We always hope that our energy and memory will never fade ____________ as we become old.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "down",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "out",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "away",
+          "translate": ""
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "14-084",
+      "type": "短语与搭配",
+      "question": "John finally agreed to preside _______ the reading club since there was no one else who wanted to lead the meetings.",
+      "options": [
+        {
+          "key": "A",
+          "text": "over",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "for",
+          "translate": ""
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-085",
+      "type": "短语与搭配",
+      "question": "The deviation of their action ______ the original plan made us completely confused.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on",
+          "translate": ""
+        },
+        {
+          "key": "B",
+          "text": "from",
+          "translate": ""
+        },
+        {
+          "key": "C",
+          "text": "in",
+          "translate": ""
+        },
+        {
+          "key": "D",
+          "text": "at",
+          "translate": ""
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "14-086",
+      "type": "近义词",
+      "question": "The performance was definitely [sensational], leaving the audience in awe.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sentimental",
+          "translate": "多愁善感的；情感上的"
+        },
+        {
+          "key": "B",
+          "text": "sensible",
+          "translate": "明智的"
+        },
+        {
+          "key": "C",
+          "text": "breathtaking",
+          "translate": "惊人的；令人屏息的"
+        },
+        {
+          "key": "D",
+          "text": "breathable",
+          "translate": "透气的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-087",
+      "type": "近义词",
+      "question": "This essay is so loose and [obscure] that it is difficult to make out what it is he is trying to say.",
+      "options": [
+        {
+          "key": "A",
+          "text": "unclear",
+          "translate": "不清楚的"
+        },
+        {
+          "key": "B",
+          "text": "unknown",
+          "translate": "未知的"
+        },
+        {
+          "key": "C",
+          "text": "mysterious",
+          "translate": "神秘的"
+        },
+        {
+          "key": "D",
+          "text": "notorious",
+          "translate": "臭名昭著的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-088",
+      "type": "近义词",
+      "question": "The seedlings of [cereal] crops began to grow after the rain, which was what the farmers had expected for a long time.",
+      "options": [
+        {
+          "key": "A",
+          "text": "vegetable",
+          "translate": "蔬菜"
+        },
+        {
+          "key": "B",
+          "text": "fruit",
+          "translate": "水果"
+        },
+        {
+          "key": "C",
+          "text": "grain",
+          "translate": "谷物；颗粒"
+        },
+        {
+          "key": "D",
+          "text": "plant",
+          "translate": "植物；工厂"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "14-089",
+      "type": "近义词",
+      "question": "After a careful investigation, the government decided to [renovate] the old house into a cultural place.",
+      "options": [
+        {
+          "key": "A",
+          "text": "restore",
+          "translate": "修复；恢复"
+        },
+        {
+          "key": "B",
+          "text": "recover",
+          "translate": "恢复"
+        },
+        {
+          "key": "C",
+          "text": "refresh",
+          "translate": "刷新；使恢复精神"
+        },
+        {
+          "key": "D",
+          "text": "revise",
+          "translate": "修改"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "14-090",
+      "type": "短语与搭配",
+      "question": "During the meeting, nobody wanted to talk about the budget cuts, which was the [elephant in the room] that affected everyone's job security.",
+      "options": [
+        {
+          "key": "A",
+          "text": "most important topic",
+          "translate": "最重要的话题"
+        },
+        {
+          "key": "B",
+          "text": "significant but uncomfortable topic",
+          "translate": "重要但令人不适的话题"
+        },
+        {
+          "key": "C",
+          "text": "obvious and dangerous topic",
+          "translate": "明显且危险的话题"
+        },
+        {
+          "key": "D",
+          "text": "unimportant but necessary topic",
+          "translate": "不重要但必要的话题"
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}

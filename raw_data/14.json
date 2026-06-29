@@ -1,0 +1,1178 @@
+{
+  "source_file": "词汇测试14.pdf",
+  "exam": "14",
+  "schema_note": "marked_answer is the answer originally marked in the PDF; no answer corrections were applied.",
+  "question_count": 90,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Our residents complain that ________ workers have threatened to take already scarce jobs in this city.",
+      "options": {
+        "A": "immigrating",
+        "B": "migrant",
+        "C": "migration",
+        "D": "emigrant"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "migrant",
+      "source_page": 1
+    },
+    {
+      "number": 2,
+      "question": "The navies of the two countries have _______ maritime operations in the western areas of the Ocean.",
+      "options": {
+        "A": "conductive",
+        "B": "conducted",
+        "C": "conductions",
+        "D": "conductors"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "conducted",
+      "source_page": 1
+    },
+    {
+      "number": 3,
+      "question": "Excessive work and insufficient rest could lead to an unhealthy lifestyle, with subsequent _______ of the immune system.",
+      "options": {
+        "A": "depression",
+        "B": "oppression",
+        "C": "suppression",
+        "D": "impression"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "suppression",
+      "source_page": 1
+    },
+    {
+      "number": 4,
+      "question": "I have kept this old watch for _______ reasons since I don't need it for practical purposes. It was a gift from my mother when I graduated from high school.",
+      "options": {
+        "A": "sensory",
+        "B": "sensation",
+        "C": "sentimental",
+        "D": "sentiment"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "sentimental",
+      "source_page": 1
+    },
+    {
+      "number": 5,
+      "question": "According to the university regulations, students may be granted an _____ from some classes in the curriculum for different reasons.",
+      "options": {
+        "A": "exception",
+        "B": "exemption",
+        "C": "exertion",
+        "D": "execution"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "exemption",
+      "source_page": 2
+    },
+    {
+      "number": 6,
+      "question": "Chinese sun-protection market is surging along with the increasing consumer demand among people who are now more ______ of the negative impacts of ultraviolet rays.",
+      "options": {
+        "A": "critical",
+        "B": "conscious",
+        "C": "confident",
+        "D": "curious"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "conscious",
+      "source_page": 2
+    },
+    {
+      "number": 7,
+      "question": "The witness was pressured to cover for the defendant's whereabouts on the night when the little girl was killed, but he refused to lie ______ oath.",
+      "options": {
+        "A": "in",
+        "B": "with",
+        "C": "at",
+        "D": "under"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "under",
+      "source_page": 2
+    },
+    {
+      "number": 8,
+      "question": "No one can make great achievements ________ through lots of hardships and mistakes.",
+      "options": {
+        "A": "except",
+        "B": "given",
+        "C": "after",
+        "D": "during"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "except",
+      "source_page": 2
+    },
+    {
+      "number": 9,
+      "question": "The board of directors disapproved _______ the proposed budget cuts, citing potential negative impacts on employee morale and overall company performance.",
+      "options": {
+        "A": "on",
+        "B": "of",
+        "C": "about",
+        "D": "against"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "of",
+      "source_page": 2
+    },
+    {
+      "number": 10,
+      "question": "The twin sisters are so similar that one is often mistaken ________ the other even by their grandparents.",
+      "options": {
+        "A": "to",
+        "B": "towards",
+        "C": "for",
+        "D": "by"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "for",
+      "source_page": 3
+    },
+    {
+      "number": 11,
+      "question": "The scientist is [doubtful] about the new theory, questioning its validity and trying to find more evidence.",
+      "options": {
+        "A": "scornful",
+        "B": "superstitious",
+        "C": "sarcastic",
+        "D": "sceptical"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "sceptical",
+      "source_page": 3
+    },
+    {
+      "number": 12,
+      "question": "The report shows that the Supreme Court has [overturned] more than 300 cases over the past 200 years.",
+      "options": {
+        "A": "cut down",
+        "B": "knocked over",
+        "C": "passed on",
+        "D": "ruled against"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "ruled against",
+      "source_page": 3
+    },
+    {
+      "number": 13,
+      "question": "The dancing during the long break will make a pleasant [diversion] for students..",
+      "options": {
+        "A": "branch",
+        "B": "separation",
+        "C": "switch",
+        "D": "relaxation"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "relaxation",
+      "source_page": 3
+    },
+    {
+      "number": 14,
+      "question": "Thousands of people were rescued as they had been [evacuated] from the town shortly before the natural disaster.",
+      "options": {
+        "A": "deserted",
+        "B": "abandoned",
+        "C": "replaced",
+        "D": "withdrawn"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "withdrawn",
+      "source_page": 3
+    },
+    {
+      "number": 15,
+      "question": "Even though the young man is 20 years old, he is still [tied to his mother’s apron strings].",
+      "options": {
+        "A": "dependent on his mom",
+        "B": "attached to his mom",
+        "C": "rebellious against his mom",
+        "D": "similar to his mom"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "dependent on his mom",
+      "source_page": 4
+    },
+    {
+      "number": 16,
+      "question": "Fiona looked quite stunning, wearing a white silk blouse which ________ her olive skin perfectly.",
+      "options": {
+        "A": "completed",
+        "B": "complimented",
+        "C": "complicated",
+        "D": "complemented"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "complemented",
+      "source_page": 4
+    },
+    {
+      "number": 17,
+      "question": "Doing farm work is quite painful for them in summer vacation. _________, they are sometimes assigned schoolwork they find distasteful.",
+      "options": {
+        "A": "Likely",
+        "B": "Likewise",
+        "C": "Alike",
+        "D": "Unlikely"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "Likewise",
+      "source_page": 4
+    },
+    {
+      "number": 18,
+      "question": "The parents were devastated when they found their rebellious son had participated in ______ activities.",
+      "options": {
+        "A": "explicit",
+        "B": "implicit",
+        "C": "elicit",
+        "D": "illicit"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "illicit",
+      "source_page": 4
+    },
+    {
+      "number": 19,
+      "question": "The sunrise seen from the top of the mountain is a tremendous _______, which attracts tens of thousands of visitors from around the world.",
+      "options": {
+        "A": "spectrum",
+        "B": "spectator",
+        "C": "spectacular",
+        "D": "spectacle"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "spectacle",
+      "source_page": 4
+    },
+    {
+      "number": 20,
+      "question": "Though Julie is 50 pounds overweight she is still __________to the temptation of eating junk food.",
+      "options": {
+        "A": "suspected",
+        "B": "suspicious",
+        "C": "susceptible",
+        "D": "suspectable"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "susceptible",
+      "source_page": 5
+    },
+    {
+      "number": 21,
+      "question": "The article argues that the current obsession _____ exam results is actually harming the education of our children.",
+      "options": {
+        "A": "for",
+        "B": "of",
+        "C": "over",
+        "D": "with"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "with",
+      "source_page": 5
+    },
+    {
+      "number": 22,
+      "question": "As the disease killed more and more villagers, the doctors had to find the cure, ______ of the cost and barriers.",
+      "options": {
+        "A": "instead",
+        "B": "perspective",
+        "C": "irrespective",
+        "D": "regard"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "irrespective",
+      "source_page": 5
+    },
+    {
+      "number": 23,
+      "question": "A political clash _______ the two parties happened and quickly developed into open conflict.",
+      "options": {
+        "A": "over",
+        "B": "with",
+        "C": "between",
+        "D": "on"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "between",
+      "source_page": 5
+    },
+    {
+      "number": 24,
+      "question": "We will ________ to strict sales ethics as usual, with none of the disturbing phone calls and text messages.",
+      "options": {
+        "A": "adhere",
+        "B": "resign",
+        "C": "adjust",
+        "D": "respond"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "adhere",
+      "source_page": 5
+    },
+    {
+      "number": 25,
+      "question": "_________ retrospect, I think I should have been more hardworking to make more academic achievements.",
+      "options": {
+        "A": "For",
+        "B": "At",
+        "C": "In",
+        "D": "To"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "In",
+      "source_page": 6
+    },
+    {
+      "number": 26,
+      "question": "University officials deny that the [pending] resignation of the president is related to the financial disaster.",
+      "options": {
+        "A": "eminent",
+        "B": "imminent",
+        "C": "imperative",
+        "D": "operative"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "imminent",
+      "source_page": 6
+    },
+    {
+      "number": 27,
+      "question": "Sam was able to [mingle] with other students at the party, discussing with them about a variety of things like politics.",
+      "options": {
+        "A": "socialize",
+        "B": "reconcile",
+        "C": "combine",
+        "D": "involve"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "socialize",
+      "source_page": 6
+    },
+    {
+      "number": 28,
+      "question": "There are a large number of entertainment facilities in the [vicinity] of your holiday accommodation or in the resort area generally.",
+      "options": {
+        "A": "proximity",
+        "B": "margin",
+        "C": "affiliate",
+        "D": "venue"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "proximity",
+      "source_page": 6
+    },
+    {
+      "number": 29,
+      "question": "As a young scientist, the only [ladder] to assure success is to be realistic and work hard.",
+      "options": {
+        "A": "means",
+        "B": "destination",
+        "C": "media",
+        "D": "resource"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "means",
+      "source_page": 6
+    },
+    {
+      "number": 30,
+      "question": "It is one of the most important and valuable abilities to [regulate] your emotion in the face of difficulty.",
+      "options": {
+        "A": "operate",
+        "B": "manage",
+        "C": "organize",
+        "D": "address"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "manage",
+      "source_page": 7
+    },
+    {
+      "number": 31,
+      "question": "Charging high fees, the nursing home has a ___________ to provide the best possible care for the old people.",
+      "options": {
+        "A": "command",
+        "B": "commitment",
+        "C": "commodity",
+        "D": "commission"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "commitment",
+      "source_page": 7
+    },
+    {
+      "number": 32,
+      "question": "We should consider the possible harm generated by AI tools and take measures to _______ any negative effects",
+      "options": {
+        "A": "act",
+        "B": "interact",
+        "C": "counteract",
+        "D": "enact"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "counteract",
+      "source_page": 7
+    },
+    {
+      "number": 33,
+      "question": "Today, what we need our education system to do is a _________ change that has never been so different and far-reaching in our history.",
+      "options": {
+        "A": "radial",
+        "B": "radical",
+        "C": "rational",
+        "D": "racial"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "radical",
+      "source_page": 7
+    },
+    {
+      "number": 34,
+      "question": "The award was established in the last decade as a special distinction for ______ scholars in this field.",
+      "options": {
+        "A": "imminent",
+        "B": "eminent",
+        "C": "immigrant",
+        "D": "emitting"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "eminent",
+      "source_page": 7
+    },
+    {
+      "number": 35,
+      "question": "Currently, the priority for our department is to ________ the customer's confidence in our product.",
+      "options": {
+        "A": "contain",
+        "B": "attain",
+        "C": "detain",
+        "D": "maintain"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "maintain",
+      "source_page": 8
+    },
+    {
+      "number": 36,
+      "question": "Most students would actually relate to John, who admitted to having nodded off ______ the professor's boring lecture.",
+      "options": {
+        "A": "in the sense of",
+        "B": "in the midst of",
+        "C": "in spite of",
+        "D": "in favor of"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "in the midst of",
+      "source_page": 8
+    },
+    {
+      "number": 37,
+      "question": "For many office workers, movie watching is a good outlet _______ their pressure.",
+      "options": {
+        "A": "for",
+        "B": "from",
+        "C": "over",
+        "D": "against"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "for",
+      "source_page": 8
+    },
+    {
+      "number": 38,
+      "question": "Nowadays, you don't have to queue _________ in the shops, as you can buy almost any product with just a few clicks of your mouse.",
+      "options": {
+        "A": "up",
+        "B": "along",
+        "C": "out",
+        "D": "on"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "up",
+      "source_page": 8
+    },
+    {
+      "number": 39,
+      "question": "The manager suggests it should become a custom to give employees regular feedback ____________ their work.",
+      "options": {
+        "A": "from",
+        "B": "on",
+        "C": "over",
+        "D": "against"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "on",
+      "source_page": 8
+    },
+    {
+      "number": 40,
+      "question": "The government was planning to build a multi-deck parking structure adjacent ________ the hospital.",
+      "options": {
+        "A": "in",
+        "B": "against",
+        "C": "to",
+        "D": "from"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "to",
+      "source_page": 9
+    },
+    {
+      "number": 41,
+      "question": "The [brochure] she takes from the tourist center offers a wide choice of hotels, apartments and holiday homes.",
+      "options": {
+        "A": "photocopy",
+        "B": "magazine",
+        "C": "newsletter",
+        "D": "leaflet"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "leaflet",
+      "source_page": 9
+    },
+    {
+      "number": 42,
+      "question": "We should try to know the negative [connotations] of the events.",
+      "options": {
+        "A": "bias",
+        "B": "implication",
+        "C": "connection",
+        "D": "significance"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "implication",
+      "source_page": 9
+    },
+    {
+      "number": 43,
+      "question": "The celebrity couple is making the most [elaborate] preparations for their wedding in the 18th-century castle.",
+      "options": {
+        "A": "expensive",
+        "B": "extinct",
+        "C": "exquisite",
+        "D": "exotic"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "exquisite",
+      "source_page": 9
+    },
+    {
+      "number": 44,
+      "question": "This machine has a [flexible] and user-friendly operation system convenient for young and advanced users alike.",
+      "options": {
+        "A": "bendable",
+        "B": "comfortable",
+        "C": "adaptable",
+        "D": "fashionable"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "adaptable",
+      "source_page": 9
+    },
+    {
+      "number": 45,
+      "question": "The family photo she cherished for ten years occupied the most [prominent] place in her living room.",
+      "options": {
+        "A": "outstanding",
+        "B": "noticeable",
+        "C": "secret",
+        "D": "sacred"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "noticeable",
+      "source_page": 10
+    },
+    {
+      "number": 46,
+      "question": "A few short chapters are _______ to specific aspects of university life in the book.",
+      "options": {
+        "A": "dedicational",
+        "B": "dedicative",
+        "C": "dedicating",
+        "D": "dedicated"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "dedicated",
+      "source_page": 10
+    },
+    {
+      "number": 47,
+      "question": "This meeting participant approaches the international problem from a completely different ________.",
+      "options": {
+        "A": "perceptive",
+        "B": "perspective",
+        "C": "prospective",
+        "D": "prospect"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "perspective",
+      "source_page": 10
+    },
+    {
+      "number": 48,
+      "question": "The new technology is all very cool, though some experts are likely to _________ concerns that it can invade privacy.",
+      "options": {
+        "A": "rise",
+        "B": "raise",
+        "C": "raid",
+        "D": "rack"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "raise",
+      "source_page": 10
+    },
+    {
+      "number": 49,
+      "question": "Standing on the top of the hill, the climbers could see a(n) ______ city skyline against the setting sun, creating a picturesque view.",
+      "options": {
+        "A": "resistant",
+        "B": "instant",
+        "C": "distant",
+        "D": "constant"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "distant",
+      "source_page": 10
+    },
+    {
+      "number": 50,
+      "question": "This herbal spray can____________ the mosquitoes and keep them at bay, so it is always a hot seller.",
+      "options": {
+        "A": "propel",
+        "B": "compel",
+        "C": "expel",
+        "D": "repel"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "repel",
+      "source_page": 11
+    },
+    {
+      "number": 51,
+      "question": "Once _________ sail the 300 passengers found themselves crowded into a substandard cruise ship.",
+      "options": {
+        "A": "under",
+        "B": "through",
+        "C": "via",
+        "D": "by"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "under",
+      "source_page": 11
+    },
+    {
+      "number": 52,
+      "question": "The factory was closed for failing to comply ______ government safety rules in the past four years.",
+      "options": {
+        "A": "on",
+        "B": "to",
+        "C": "by",
+        "D": "with"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "with",
+      "source_page": 11
+    },
+    {
+      "number": 53,
+      "question": "There is still an opportunity for our team to win the game, only if all of us can _______ the courage to take it.",
+      "options": {
+        "A": "cheer up",
+        "B": "tear up",
+        "C": "summon up",
+        "D": "clean up"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "summon up",
+      "source_page": 11
+    },
+    {
+      "number": 54,
+      "question": "The country's economy is currently _______ deficit, with government expenditures exceeding its revenue.",
+      "options": {
+        "A": "in",
+        "B": "under",
+        "C": "below",
+        "D": "of"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "in",
+      "source_page": 11
+    },
+    {
+      "number": 55,
+      "question": "They are worried that this problem will linger ______ for a long time unless both sides are willing to talk and make peace.",
+      "options": {
+        "A": "on",
+        "B": "away",
+        "C": "with",
+        "D": "around"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "on",
+      "source_page": 12
+    },
+    {
+      "number": 56,
+      "question": "This project shows David has the brain and ability to [graduate] from a common worker to a high official in the company.",
+      "options": {
+        "A": "leave campus",
+        "B": "finish university studies",
+        "C": "train himself",
+        "D": "change himself"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "change himself",
+      "source_page": 12
+    },
+    {
+      "number": 57,
+      "question": "Mao Dun Literature Prize is one of the most [prestigious] literary awards in China.",
+      "options": {
+        "A": "reputable",
+        "B": "notorious",
+        "C": "remarkable",
+        "D": "glorious"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "reputable",
+      "source_page": 12
+    },
+    {
+      "number": 58,
+      "question": "The experienced detective was surprised that the suspect left his gun [in plain sight].",
+      "options": {
+        "A": "easy to be noticed",
+        "B": "easy to be used",
+        "C": "hidden in a dark place",
+        "D": "hidden in a proper place"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "easy to be noticed",
+      "source_page": 12
+    },
+    {
+      "number": 59,
+      "question": "The local people tried [cultivating] the special beans brought from the western part of the country.",
+      "options": {
+        "A": "nurturing",
+        "B": "accumulating",
+        "C": "generating",
+        "D": "processing"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "nurturing",
+      "source_page": 12
+    },
+    {
+      "number": 60,
+      "question": "After completing the renovation, they were left with a large amount of construction waste to be taken care of, so they hired a company to [handle its disposal] properly.",
+      "options": {
+        "A": "make use of the resources",
+        "B": "evaluate the value",
+        "C": "get rid of the waste",
+        "D": "rebalance the budget"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "get rid of the waste",
+      "source_page": 13
+    },
+    {
+      "number": 61,
+      "question": "The company has taken some measures to increase its ability to ___________ more income.",
+      "options": {
+        "A": "separate",
+        "B": "generate",
+        "C": "accelerate",
+        "D": "operate"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "generate",
+      "source_page": 13
+    },
+    {
+      "number": 62,
+      "question": "This soccer player has made a _________ recovery considering most other players would have been ruled out for the rest of the season.",
+      "options": {
+        "A": "remarkable",
+        "B": "renewable",
+        "C": "reparable",
+        "D": "reliable"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "remarkable",
+      "source_page": 13
+    },
+    {
+      "number": 63,
+      "question": "In general, every household and every firm are motivated to _______ the value associated with the resources and goods they control.",
+      "options": {
+        "A": "maximize",
+        "B": "decentralize",
+        "C": "privatize",
+        "D": "victimize"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "maximize",
+      "source_page": 13
+    },
+    {
+      "number": 64,
+      "question": "This type of snake can produce the most _______ poison known to us from the entire animal world. One bite from it has enough poison to kill 100 adult people.",
+      "options": {
+        "A": "patent",
+        "B": "potent",
+        "C": "patient",
+        "D": "petition"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "potent",
+      "source_page": 13
+    },
+    {
+      "number": 65,
+      "question": "According to the schedule, the competition will be _____________by two short vow speeches made by the representatives of judges and contestants.",
+      "options": {
+        "A": "preceded",
+        "B": "conceded",
+        "C": "processed",
+        "D": "recessed"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "preceded",
+      "source_page": 14
+    },
+    {
+      "number": 66,
+      "question": "The rescuing team that the government organized had to call _______ the search due to worsening weather.",
+      "options": {
+        "A": "out",
+        "B": "up",
+        "C": "off",
+        "D": "on"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "off",
+      "source_page": 14
+    },
+    {
+      "number": 67,
+      "question": "The new regulations were implemented in correspondence _______ the recommendations provided by the expert panel.",
+      "options": {
+        "A": "with",
+        "B": "to",
+        "C": "of",
+        "D": "between"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "to",
+      "source_page": 14
+    },
+    {
+      "number": 68,
+      "question": "A teacher's job now is much more than to just impart knowledge about science and the humanities _____ students.",
+      "options": {
+        "A": "in",
+        "B": "for",
+        "C": "with",
+        "D": "to"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "to",
+      "source_page": 14
+    },
+    {
+      "number": 69,
+      "question": "The final result of the election shows 90 percent in _____________ of the new president, compared to 10 percent against.",
+      "options": {
+        "A": "case",
+        "B": "charge",
+        "C": "favor",
+        "D": "face"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "favor",
+      "source_page": 14
+    },
+    {
+      "number": 70,
+      "question": "The testing sample, involving 400 sentences each of which contains at least one English name, is extracted _______ from a huge language database.",
+      "options": {
+        "A": "at random",
+        "B": "by chance",
+        "C": "out of order",
+        "D": "on purpose"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "at random",
+      "source_page": 15
+    },
+    {
+      "number": 71,
+      "question": "The speech given by the key speaker clearly [provoked] public awareness and social concern to these school kids.",
+      "options": {
+        "A": "evolved",
+        "B": "revolved",
+        "C": "evoked",
+        "D": "revoked"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "evoked",
+      "source_page": 15
+    },
+    {
+      "number": 72,
+      "question": "Although the three levels of the coursebooks are written by different authors, they go well as a [coherent] whole.",
+      "options": {
+        "A": "well-organized",
+        "B": "complete",
+        "C": "relevant",
+        "D": "cooperative"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "well-organized",
+      "source_page": 15
+    },
+    {
+      "number": 73,
+      "question": "I hate to be [blunt] , Frank, but your girlfriend seems to be quite insensitive to your feelings.",
+      "options": {
+        "A": "tight-mouthed",
+        "B": "sharp-eyed",
+        "C": "straightforward",
+        "D": "carefree"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "straightforward",
+      "source_page": 15
+    },
+    {
+      "number": 74,
+      "question": "Professors should also try to provide necessary support for students who lacked [confidence] about belonging at such a top institution.",
+      "options": {
+        "A": "insurance",
+        "B": "secret",
+        "C": "progress",
+        "D": "belief"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "belief",
+      "source_page": 15
+    },
+    {
+      "number": 75,
+      "question": "After an absence of nearly ten years, the singer is once again [in the spotlight], mainly due to her role in a movie this year.",
+      "options": {
+        "A": "getting wide acknowledgement",
+        "B": "catching public attention",
+        "C": "receiving more assistance",
+        "D": "suffering heavy losses"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "catching public attention",
+      "source_page": 16
+    },
+    {
+      "number": 76,
+      "question": "If you want to cite someone’s remarks as expert testimony, make sure it is from a ________ source.",
+      "options": {
+        "A": "credible",
+        "B": "credit",
+        "C": "credibility",
+        "D": "creditable"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "credible",
+      "source_page": 16
+    },
+    {
+      "number": 77,
+      "question": "When travelling around China, you will find that people speak the same language, Chinese, although in very different _________ dialects.",
+      "options": {
+        "A": "relative",
+        "B": "relevant",
+        "C": "regional",
+        "D": "religious"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "regional",
+      "source_page": 16
+    },
+    {
+      "number": 78,
+      "question": "For a moment I was blinded by the _____ of headlights coming towards me.",
+      "options": {
+        "A": "glare",
+        "B": "gleam",
+        "C": "glimmer",
+        "D": "glitter"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "glare",
+      "source_page": 16
+    },
+    {
+      "number": 79,
+      "question": "The new interactive learning platform provides a highly ______ experience for students, offering engaging content that enhances their understanding and knowledge in various subjects.",
+      "options": {
+        "A": "inductive",
+        "B": "reductional",
+        "C": "deductive",
+        "D": "educational"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "educational",
+      "source_page": 16
+    },
+    {
+      "number": 80,
+      "question": "Let's warm up by placing hands on shoulders and move elbows up, back, and down, in a _______ motion.",
+      "options": {
+        "A": "circus",
+        "B": "circuit",
+        "C": "circulate",
+        "D": "circular"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "circular",
+      "source_page": 17
+    },
+    {
+      "number": 81,
+      "question": "After graduation, John rent a small apartment for its proximity ___________ his workplace.",
+      "options": {
+        "A": "for",
+        "B": "in",
+        "C": "at",
+        "D": "to"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "to",
+      "source_page": 17
+    },
+    {
+      "number": 82,
+      "question": "In _________ of what you think about him personally, his reformations have been proved to be effective.",
+      "options": {
+        "A": "view",
+        "B": "spite",
+        "C": "case",
+        "D": "terms"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "spite",
+      "source_page": 17
+    },
+    {
+      "number": 83,
+      "question": "We always hope that our energy and memory will never fade ____________ as we become old.",
+      "options": {
+        "A": "in",
+        "B": "down",
+        "C": "out",
+        "D": "away"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "away",
+      "source_page": 17
+    },
+    {
+      "number": 84,
+      "question": "John finally agreed to preside _______ the reading club since there was no one else who wanted to lead the meetings.",
+      "options": {
+        "A": "over",
+        "B": "on",
+        "C": "in",
+        "D": "for"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "over",
+      "source_page": 17
+    },
+    {
+      "number": 85,
+      "question": "The deviation of their action ______ the original plan made us completely confused.",
+      "options": {
+        "A": "on",
+        "B": "from",
+        "C": "in",
+        "D": "at"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "from",
+      "source_page": 18
+    },
+    {
+      "number": 86,
+      "question": "The performance was definitely [sensational], leaving the audience in awe.",
+      "options": {
+        "A": "sentimental",
+        "B": "sensible",
+        "C": "breathtaking",
+        "D": "breathable"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "breathtaking",
+      "source_page": 18
+    },
+    {
+      "number": 87,
+      "question": "This essay is so loose and [obscure] that it is difficult to make out what it is he is trying to say.",
+      "options": {
+        "A": "unclear",
+        "B": "unknown",
+        "C": "mysterious",
+        "D": "notorious"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "unclear",
+      "source_page": 18
+    },
+    {
+      "number": 88,
+      "question": "The seedlings of [cereal] crops began to grow after the rain, which was what the farmers had expected for a long time.",
+      "options": {
+        "A": "vegetable",
+        "B": "fruit",
+        "C": "grain",
+        "D": "plant"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "grain",
+      "source_page": 18
+    },
+    {
+      "number": 89,
+      "question": "After a careful investigation, the government decided to [renovate] the old house into a cultural place.",
+      "options": {
+        "A": "restore",
+        "B": "recover",
+        "C": "refresh",
+        "D": "revise"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "restore",
+      "source_page": 18
+    },
+    {
+      "number": 90,
+      "question": "During the meeting, nobody wanted to talk about the budget cuts, which was the [elephant in the room] that affected everyone's job security.",
+      "options": {
+        "A": "most important topic",
+        "B": "significant but uncomfortable topic",
+        "C": "obvious and dangerous topic",
+        "D": "unimportant but necessary topic"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "significant but uncomfortable topic",
+      "source_page": 19
+    }
+  ]
+}

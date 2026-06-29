@@ -1,0 +1,1178 @@
+{
+  "source_file": "词汇测试13.pdf",
+  "exam": "13",
+  "schema_note": "marked_answer is the answer originally marked in the PDF; no answer corrections were applied.",
+  "question_count": 90,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Economists warn that enormous pressures in the region could build up, forcing people to _____ eastwards to areas with more job opportunities.",
+      "options": {
+        "A": "immigrate",
+        "B": "emigrate",
+        "C": "immigrant",
+        "D": "emigrant"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "emigrate",
+      "source_page": 2
+    },
+    {
+      "number": 2,
+      "question": "Witnesses were asked to stick to the facts and leave _________ all emotion and sentiment.",
+      "options": {
+        "A": "aside",
+        "B": "out",
+        "C": "behind",
+        "D": "alone"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "aside",
+      "source_page": 2
+    },
+    {
+      "number": 3,
+      "question": "As a senior clerk of the company, most of his jobs are essentially desk-bound, and [clerical] or managerial in nature.",
+      "options": {
+        "A": "numerical",
+        "B": "administrative",
+        "C": "academic",
+        "D": "technical"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "administrative",
+      "source_page": 2
+    },
+    {
+      "number": 4,
+      "question": "This company is ready to roll ________ a trial program to spur sales of electric automobiles and vehicles.",
+      "options": {
+        "A": "over",
+        "B": "up",
+        "C": "out",
+        "D": "away"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "out",
+      "source_page": 3
+    },
+    {
+      "number": 5,
+      "question": "During the Chengdu World University Games, some areas of Chengdu implemented ________ Day Driving policy.",
+      "options": {
+        "A": "Alternated",
+        "B": "Alternative",
+        "C": "Alternate",
+        "D": "Alterable"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "Alternate",
+      "source_page": 3
+    },
+    {
+      "number": 6,
+      "question": "After the _____ of last week's defeat, the Yankees were back on form and wanted to win their honor back.",
+      "options": {
+        "A": "humidity",
+        "B": "humility",
+        "C": "humiliation",
+        "D": "humanity"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "humiliation",
+      "source_page": 3
+    },
+    {
+      "number": 7,
+      "question": "The reason for my recommendation is that this film gives us a peep _____ the curtain at a Broadway musical.",
+      "options": {
+        "A": "around",
+        "B": "behind",
+        "C": "over",
+        "D": "under"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "behind",
+      "source_page": 4
+    },
+    {
+      "number": 8,
+      "question": "After years of preparation and training, the team began their expedition _______ earnest, determined to conquer the highest mountain of the area.",
+      "options": {
+        "A": "of",
+        "B": "for",
+        "C": "at",
+        "D": "in"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "in",
+      "source_page": 4
+    },
+    {
+      "number": 9,
+      "question": "The China-made airplane C919 departed _______ Shanghai Hongqiao International Airport, marking a significant milestone for the country's aviation industry.",
+      "options": {
+        "A": "away",
+        "B": "off",
+        "C": "from",
+        "D": "at"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "from",
+      "source_page": 4
+    },
+    {
+      "number": 10,
+      "question": "The detective went to the ball [in disguise] to observe the suspects without being recognized.",
+      "options": {
+        "A": "hiding true identity",
+        "B": "making a face",
+        "C": "playing down",
+        "D": "putting on dancing shoes"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "hiding true identity",
+      "source_page": 5
+    },
+    {
+      "number": 11,
+      "question": "Despite the reported looming prospect, the CEO expresses the cautious _______ about the investment.",
+      "options": {
+        "A": "optimism",
+        "B": "optimum",
+        "C": "optimist",
+        "D": "optician"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "optimism",
+      "source_page": 5
+    },
+    {
+      "number": 12,
+      "question": "The government has launched a crackdown ________ off-campus tutoring, aiming to relieve the burden to students.",
+      "options": {
+        "A": "on",
+        "B": "over",
+        "C": "in",
+        "D": "about"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "on",
+      "source_page": 5
+    },
+    {
+      "number": 13,
+      "question": "Rescue attempts have been [hampered] by the bad weather and fears of another earthquake.",
+      "options": {
+        "A": "persisted",
+        "B": "prevented",
+        "C": "persevered",
+        "D": "presented"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "prevented",
+      "source_page": 6
+    },
+    {
+      "number": 14,
+      "question": "The country experienced an economic [depression] in the 1930s, resulting in widespread unemployment, business failures, and financial hardships for its citizens.",
+      "options": {
+        "A": "sadness",
+        "B": "pressure",
+        "C": "downturn",
+        "D": "frustration"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "downturn",
+      "source_page": 6
+    },
+    {
+      "number": 15,
+      "question": "Despite numerous challenges and dangers, the [courageous] firefighters bravely entered the burning building to rescue the trapped occupants.",
+      "options": {
+        "A": "ruthless",
+        "B": "fearless",
+        "C": "considerate",
+        "D": "advantageous"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "fearless",
+      "source_page": 6
+    },
+    {
+      "number": 16,
+      "question": "The man wore a _______ expression on his face and showed no sympathy to his wife.",
+      "options": {
+        "A": "passing",
+        "B": "passive",
+        "C": "passionate",
+        "D": "passable"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "passive",
+      "source_page": 7
+    },
+    {
+      "number": 17,
+      "question": "Compared with other industrial nations, the economic recession in Germany has been comparatively [mild] over the past 3 years.",
+      "options": {
+        "A": "light",
+        "B": "limited",
+        "C": "temperate",
+        "D": "moderate"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "moderate",
+      "source_page": 7
+    },
+    {
+      "number": 18,
+      "question": "These refugees are in a miserable state, ________, homeless, half-starved, unloved and exhausted.",
+      "options": {
+        "A": "ragged",
+        "B": "raged",
+        "C": "ranged",
+        "D": "ranked"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "ragged",
+      "source_page": 7
+    },
+    {
+      "number": 19,
+      "question": "Although it was tough, the negotiation about the border has been conducted ________ a positive manner.",
+      "options": {
+        "A": "by",
+        "B": "to",
+        "C": "at",
+        "D": "in"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "in",
+      "source_page": 8
+    },
+    {
+      "number": 20,
+      "question": "In her current position, Ann broke through the [glass ceiling] as the first woman to reach senior management level in the company.",
+      "options": {
+        "A": "social network",
+        "B": "peer isolation",
+        "C": "invisible barrier",
+        "D": "racial discrimination"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "invisible barrier",
+      "source_page": 8
+    },
+    {
+      "number": 21,
+      "question": "After a year's trial, David Johnson was finally convicted ______ murder and sentenced to life imprisonment.",
+      "options": {
+        "A": "as",
+        "B": "over",
+        "C": "on",
+        "D": "of"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "of",
+      "source_page": 8
+    },
+    {
+      "number": 22,
+      "question": "The woman couldn’t get used to the [hustle and bustle] of city life, so she decided to return to her hometown.",
+      "options": {
+        "A": "harmful environment",
+        "B": "stress and pressure",
+        "C": "fierce competition",
+        "D": "noise and quick pace"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "noise and quick pace",
+      "source_page": 9
+    },
+    {
+      "number": 23,
+      "question": "Over the past 5 decades, he had developed strong loyalty ________ the Stewart family, and therefore became a true member of the family.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "to",
+        "D": "for"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "to",
+      "source_page": 9
+    },
+    {
+      "number": 24,
+      "question": "The public is accusing this company of having prejudice ________ the female workforce.",
+      "options": {
+        "A": "against",
+        "B": "over",
+        "C": "for",
+        "D": "to"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "against",
+      "source_page": 9
+    },
+    {
+      "number": 25,
+      "question": "Blue often conveys a sense of [tranquility] because maybe we subconsciously associate the color with blue skies and oceans.",
+      "options": {
+        "A": "ambition",
+        "B": "calmness",
+        "C": "confidence",
+        "D": "expectation"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "calmness",
+      "source_page": 10
+    },
+    {
+      "number": 26,
+      "question": "Retirees in this company can receive a substantial payment in the _______ of stocks and bonuses.",
+      "options": {
+        "A": "form",
+        "B": "formation",
+        "C": "formula",
+        "D": "format"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "form",
+      "source_page": 10
+    },
+    {
+      "number": 27,
+      "question": "The debater calmly and confidently ________ the opponent's claim with logical reasoning and supporting evidence.",
+      "options": {
+        "A": "refused",
+        "B": "refuted",
+        "C": "rejected",
+        "D": "resisted"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "refuted",
+      "source_page": 10
+    },
+    {
+      "number": 28,
+      "question": "If you continue to make fun of others like that, you will _____ the good opinion of everyone.",
+      "options": {
+        "A": "fling",
+        "B": "flush",
+        "C": "forge",
+        "D": "forfeit"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "forfeit",
+      "source_page": 11
+    },
+    {
+      "number": 29,
+      "question": "Shenzhen, a small seaside village in Guangdong Province, has [mushroomed] to a crowded city of over 10 million people in the past four decades.",
+      "options": {
+        "A": "suddenly shrank",
+        "B": "quickly developed",
+        "C": "immediately converted",
+        "D": "completely assembled"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "quickly developed",
+      "source_page": 11
+    },
+    {
+      "number": 30,
+      "question": "These students have difficulty in accomplishing their goals, as they do not have the ______ motivation to push themselves.",
+      "options": {
+        "A": "intricate",
+        "B": "introverted",
+        "C": "intrinsic",
+        "D": "introspective"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "intrinsic",
+      "source_page": 11
+    },
+    {
+      "number": 31,
+      "question": "It's difficult to be enrolled in that university, which means it will ________ all the students who fail to reach its requirements.",
+      "options": {
+        "A": "include",
+        "B": "conclude",
+        "C": "exclude",
+        "D": "clue"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "exclude",
+      "source_page": 12
+    },
+    {
+      "number": 32,
+      "question": "The insurance policy provides comprehensive ______ for medical expenses, ensuring that the insured is protected in case of any unexpected health issues.",
+      "options": {
+        "A": "average",
+        "B": "beverage",
+        "C": "storage",
+        "D": "coverage"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "coverage",
+      "source_page": 12
+    },
+    {
+      "number": 33,
+      "question": "For a long time, this mountain village has been underdeveloped due to the [barren] field in the region.",
+      "options": {
+        "A": "fertile",
+        "B": "unproductive",
+        "C": "invaluable",
+        "D": "versatile"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "unproductive",
+      "source_page": 12
+    },
+    {
+      "number": 34,
+      "question": "Steve Jobs built his own computer company [from scratch] and became a multimillionaire before his thirtieth birthday.",
+      "options": {
+        "A": "without any help",
+        "B": "making all his efforts",
+        "C": "using his own way",
+        "D": "with no prior basis"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "with no prior basis",
+      "source_page": 13
+    },
+    {
+      "number": 35,
+      "question": "As difficult as it looks, one may be surprised to find that there are a/an ______ of ways to tackle this issue.",
+      "options": {
+        "A": "multitude",
+        "B": "altitude",
+        "C": "latitude",
+        "D": "attitude"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "multitude",
+      "source_page": 13
+    },
+    {
+      "number": 36,
+      "question": "There are only two powers in the world, the sword and the pen; and in the end the former is always conquered by the ________.",
+      "options": {
+        "A": "late",
+        "B": "later",
+        "C": "latter",
+        "D": "latest"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "latter",
+      "source_page": 13
+    },
+    {
+      "number": 37,
+      "question": "The old man traveled by train for two days, just to apologize to his son in person, but his son was not interested in a reconciliation _______ his father.",
+      "options": {
+        "A": "to",
+        "B": "with",
+        "C": "between",
+        "D": "on"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "with",
+      "source_page": 14
+    },
+    {
+      "number": 38,
+      "question": "The [famous] artist's latest masterpiece fascinated audience around the world.",
+      "options": {
+        "A": "notorious",
+        "B": "renowned",
+        "C": "fashionable",
+        "D": "outdated"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "renowned",
+      "source_page": 14
+    },
+    {
+      "number": 39,
+      "question": "Whether there should be commercial _______________ of the natural resources in the country is still on hot discussion in the meeting.",
+      "options": {
+        "A": "implementation",
+        "B": "limitation",
+        "C": "confrontation",
+        "D": "exploitation"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "exploitation",
+      "source_page": 14
+    },
+    {
+      "number": 40,
+      "question": "The artist always tried breaking _________ convention in everything she made, ignoring all the accepted norms of her contemporaries.",
+      "options": {
+        "A": "down",
+        "B": "into",
+        "C": "away",
+        "D": "with"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "with",
+      "source_page": 14
+    },
+    {
+      "number": 41,
+      "question": "Many jobs were lost in this country as it sinks deeper into the economic and social [recession].",
+      "options": {
+        "A": "depression",
+        "B": "progression",
+        "C": "fluctuation",
+        "D": "reflection"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "depression",
+      "source_page": 15
+    },
+    {
+      "number": 42,
+      "question": "Generally speaking, young people tend to be more aggressive while the old are more _______.",
+      "options": {
+        "A": "conserve",
+        "B": "conservative",
+        "C": "conservation",
+        "D": "conserving"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "conservative",
+      "source_page": 15
+    },
+    {
+      "number": 43,
+      "question": "The employees are given quite decent salaries, but we are worried that [unsociable] working hours could lead to psychological problems.",
+      "options": {
+        "A": "unaccountable",
+        "B": "unbearable",
+        "C": "solitary",
+        "D": "voluntary"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "solitary",
+      "source_page": 15
+    },
+    {
+      "number": 44,
+      "question": "He is a [mean] person. He never spread his warmth to other people, not to mention the use of his car.",
+      "options": {
+        "A": "inanimate",
+        "B": "unreliable",
+        "C": "ungenerous",
+        "D": "shameless"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "ungenerous",
+      "source_page": 16
+    },
+    {
+      "number": 45,
+      "question": "Quite many adolescents nowadays feel constrained ________ expressing true feelings to their parents due to the generation gap.",
+      "options": {
+        "A": "in",
+        "B": "from",
+        "C": "by",
+        "D": "through"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "from",
+      "source_page": 16
+    },
+    {
+      "number": 46,
+      "question": "The second speaker's main ________ is that doctors should do more to encourage healthy lifestyle .",
+      "options": {
+        "A": "contentment",
+        "B": "contention",
+        "C": "contest",
+        "D": "contestant"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "contention",
+      "source_page": 16
+    },
+    {
+      "number": 47,
+      "question": "Some forethought and preparation are necessary before you embark _____ the financial project.",
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "to"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "on",
+      "source_page": 17
+    },
+    {
+      "number": 48,
+      "question": "During the second World War, the pilot was forced to land in enemy territory and [kept captive] for 6 month there.",
+      "options": {
+        "A": "hidden away",
+        "B": "lost contact",
+        "C": "thrown in jail",
+        "D": "sentenced to death"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "thrown in jail",
+      "source_page": 17
+    },
+    {
+      "number": 49,
+      "question": "The different degrees of difficulty are [designated] by the numbers 1, 2 and 3.",
+      "options": {
+        "A": "memorized",
+        "B": "symbolized",
+        "C": "identified",
+        "D": "simplified"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "symbolized",
+      "source_page": 17
+    },
+    {
+      "number": 50,
+      "question": "Prior________starting their journey, the explorers made careful preparations and conducted extensive researches.",
+      "options": {
+        "A": "to",
+        "B": "on",
+        "C": "at",
+        "D": "in"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "to",
+      "source_page": 17
+    },
+    {
+      "number": 51,
+      "question": "Because there was serious injury for a large number of people, the government [launched] an investigation into the incident.",
+      "options": {
+        "A": "promoted",
+        "B": "conducted",
+        "C": "organized",
+        "D": "required"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "conducted",
+      "source_page": 18
+    },
+    {
+      "number": 52,
+      "question": "Mary's ________ departure from the press conference without any explanation caused a lot of speculation about what went wrong.",
+      "options": {
+        "A": "abrupt",
+        "B": "corrupt",
+        "C": "interrupt",
+        "D": "erupt"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "abrupt",
+      "source_page": 18
+    },
+    {
+      "number": 53,
+      "question": "For almost all its history, the study of modular arithmetic has been driven purely by its [inherent] beauty and by human curiosity.",
+      "options": {
+        "A": "intricate",
+        "B": "intrinsic",
+        "C": "intuitive",
+        "D": "intriguing"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "intrinsic",
+      "source_page": 18
+    },
+    {
+      "number": 54,
+      "question": "The government made a solemn pledge that it would never concede any territory ________ other nations.",
+      "options": {
+        "A": "for",
+        "B": "in",
+        "C": "by",
+        "D": "to"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "to",
+      "source_page": 19
+    },
+    {
+      "number": 55,
+      "question": "The orange used for this drink is a branch of the sweet oranges that are indigenous _______ East Asia.",
+      "options": {
+        "A": "in",
+        "B": "of",
+        "C": "to",
+        "D": "with"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "to",
+      "source_page": 19
+    },
+    {
+      "number": 56,
+      "question": "The reason for the low [turnout] at the football match could be that the prospect of a thunder storm scared people away.",
+      "options": {
+        "A": "appearance",
+        "B": "annoyance",
+        "C": "attendance",
+        "D": "arrogance"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "attendance",
+      "source_page": 19
+    },
+    {
+      "number": 57,
+      "question": "These file pages are all out of ________; how can I send them to my boss?",
+      "options": {
+        "A": "law",
+        "B": "order",
+        "C": "rule",
+        "D": "regulation"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "order",
+      "source_page": 19
+    },
+    {
+      "number": 58,
+      "question": "The successful execution of the project required strong ______ among various teams, each handling different aspects to achieve the desired outcome.",
+      "options": {
+        "A": "coordination",
+        "B": "coordinated",
+        "C": "coordinate",
+        "D": "coordinator"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "coordination",
+      "source_page": 20
+    },
+    {
+      "number": 59,
+      "question": "The night sky ______ with countless beautiful stars, creating a breathtaking view that filled their hearts with awe and wonder.",
+      "options": {
+        "A": "glanced",
+        "B": "glimpsed",
+        "C": "glided",
+        "D": "glittered"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "glittered",
+      "source_page": 20
+    },
+    {
+      "number": 60,
+      "question": "The boss__________ that Lily was responsible for the mistake, but it turned out that he was wrong.",
+      "options": {
+        "A": "resumed",
+        "B": "consumed",
+        "C": "presumed",
+        "D": "costumed"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "presumed",
+      "source_page": 20
+    },
+    {
+      "number": 61,
+      "question": "The forthcoming [fortnight] presents the first major test for the new young CEO of the company.",
+      "options": {
+        "A": "one week",
+        "B": "one month",
+        "C": "two weeks",
+        "D": "two months"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "two weeks",
+      "source_page": 21
+    },
+    {
+      "number": 62,
+      "question": "Many flight attendants, despite the initial excitement and enthusiasm of travelling around the world, gradually grow _______ flights.",
+      "options": {
+        "A": "out of",
+        "B": "weary of",
+        "C": "away from",
+        "D": "apart from"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "weary of",
+      "source_page": 21
+    },
+    {
+      "number": 63,
+      "question": "The show is very important so the fashion designer is very particular _______ the colors they choose.",
+      "options": {
+        "A": "for",
+        "B": "in",
+        "C": "to",
+        "D": "about"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "about",
+      "source_page": 21
+    },
+    {
+      "number": 64,
+      "question": "The city is full of clubs, karaoke bars and live shows, a great place to enjoy a lively nightlife for the [night owls].",
+      "options": {
+        "A": "people who stay up late",
+        "B": "people who get up late",
+        "C": "people who go to bed early",
+        "D": "people who get up early"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "people who stay up late",
+      "source_page": 22
+    },
+    {
+      "number": 65,
+      "question": "Since John was a child, he had always ________ to become the first black president of his country.",
+      "options": {
+        "A": "conspired",
+        "B": "aspired",
+        "C": "inspired",
+        "D": "expired"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "aspired",
+      "source_page": 22
+    },
+    {
+      "number": 66,
+      "question": "Readers familiar _________ English literature will find this movie contains a lot of elements from Shakespeare's works.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "to",
+        "D": "with"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "with",
+      "source_page": 22
+    },
+    {
+      "number": 67,
+      "question": "When visiting the zoo, the children observed that elephants collaborated _______ looking after their young.",
+      "options": {
+        "A": "with",
+        "B": "in",
+        "C": "to",
+        "D": "at"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "in",
+      "source_page": 23
+    },
+    {
+      "number": 68,
+      "question": "It was very ______ of them to buy luxuries when they could barely pay their bills.",
+      "options": {
+        "A": "extravagant",
+        "B": "extravagance",
+        "C": "extravagate",
+        "D": "extravagated"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "extravagant",
+      "source_page": 23
+    },
+    {
+      "number": 69,
+      "question": "There appears to be another [outbreak] of sickness among the animals living in the rainforest.",
+      "options": {
+        "A": "outcome",
+        "B": "outset",
+        "C": "outlook",
+        "D": "outburst"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "outburst",
+      "source_page": 23
+    },
+    {
+      "number": 70,
+      "question": "The newly passed law states that anyone committing the offence is liable________ imprisonment.",
+      "options": {
+        "A": "on",
+        "B": "to",
+        "C": "in",
+        "D": "at"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "to",
+      "source_page": 23
+    },
+    {
+      "number": 71,
+      "question": "The [fall] in the number of heart disease is largely due to the measures taken by governments in diet.",
+      "options": {
+        "A": "decline",
+        "B": "decay",
+        "C": "defeat",
+        "D": "deposit"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "decline",
+      "source_page": 24
+    },
+    {
+      "number": 72,
+      "question": "Global environmental problems, such as global warming and ocean pollution, should be dealt with through international cooperation, rather than _______ action.",
+      "options": {
+        "A": "unilateral",
+        "B": "bilateral",
+        "C": "multilateral",
+        "D": "collateral"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "unilateral",
+      "source_page": 24
+    },
+    {
+      "number": 73,
+      "question": "There is an apparent ________ between the needs of workers and those of bosses, thus conflicts arise every now and then.",
+      "options": {
+        "A": "contradiction",
+        "B": "contract",
+        "C": "contribution",
+        "D": "contraction"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "contradiction",
+      "source_page": 24
+    },
+    {
+      "number": 74,
+      "question": "The hikers reached the summit after a challenging climb, where they were rewarded with breathtaking views of the surrounding landscape from the high ______.",
+      "options": {
+        "A": "elevator",
+        "B": "elevation",
+        "C": "dictate",
+        "D": "dictation"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "elevation",
+      "source_page": 25
+    },
+    {
+      "number": 75,
+      "question": "When the teacher left the room, the student saw a ______ of keys hung from his belt.",
+      "options": {
+        "A": "bunch",
+        "B": "bulk",
+        "C": "battery",
+        "D": "branch"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "bunch",
+      "source_page": 25
+    },
+    {
+      "number": 76,
+      "question": "The company apologized for the ______, which resulted in serious consequences.",
+      "options": {
+        "A": "overview",
+        "B": "oversight",
+        "C": "oversee",
+        "D": "overwatch"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "oversight",
+      "source_page": 25
+    },
+    {
+      "number": 77,
+      "question": "A careful female observer can easily ________ a note of unhappiness in her voice.",
+      "options": {
+        "A": "perceive",
+        "B": "receive",
+        "C": "deceive",
+        "D": "conceive"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "perceive",
+      "source_page": 25
+    },
+    {
+      "number": 78,
+      "question": "Joe, the youngest child in the family, is undoubtedly [the apple of his parents' eye].",
+      "options": {
+        "A": "his parents' apple",
+        "B": "his parents' treasure",
+        "C": "his parents' eye",
+        "D": "his parents' property"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "his parents' treasure",
+      "source_page": 26
+    },
+    {
+      "number": 79,
+      "question": "It is generally required that passengers turn off their mobile phones before the________ of the flight.",
+      "options": {
+        "A": "commentary",
+        "B": "comment",
+        "C": "commerce",
+        "D": "commencement"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "commencement",
+      "source_page": 26
+    },
+    {
+      "number": 80,
+      "question": "It is the CEO's duty to preside_________ the board meeting to discuss important strategies and decisions.",
+      "options": {
+        "A": "on",
+        "B": "for",
+        "C": "with",
+        "D": "over"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "over",
+      "source_page": 26
+    },
+    {
+      "number": 81,
+      "question": "Unexpectedly, the judge has issued a warrant _________ the arrest of the suspect.",
+      "options": {
+        "A": "against",
+        "B": "for",
+        "C": "to",
+        "D": "at"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "for",
+      "source_page": 26
+    },
+    {
+      "number": 82,
+      "question": "The anniversary should be _______ to highlight the importance of peace and spirit of patriotism.",
+      "options": {
+        "A": "commemorated",
+        "B": "compiled",
+        "C": "commuted",
+        "D": "composed"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "commemorated",
+      "source_page": 27
+    },
+    {
+      "number": 83,
+      "question": "His failure in the Olympic Games made him feel [gloomy] about his future career.",
+      "options": {
+        "A": "deprived",
+        "B": "depressed",
+        "C": "despised",
+        "D": "desolated"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "depressed",
+      "source_page": 27
+    },
+    {
+      "number": 84,
+      "question": "In a hurry to leave the room, Nancy ________ her backpack and put some books and stuff inside it.",
+      "options": {
+        "A": "gripped",
+        "B": "grinned",
+        "C": "grabbed",
+        "D": "grinded"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "grabbed",
+      "source_page": 27
+    },
+    {
+      "number": 85,
+      "question": "As a patient with high blood pressure, he has to ______ to a strict low-fat and low-salt diet.",
+      "options": {
+        "A": "adopt",
+        "B": "aspire",
+        "C": "adhere",
+        "D": "associate"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "adhere",
+      "source_page": 27
+    },
+    {
+      "number": 86,
+      "question": "This riddle was so complex that it [puzzled] even the most experienced puzzle solver in this team.",
+      "options": {
+        "A": "preoccupied",
+        "B": "retorted",
+        "C": "soothed",
+        "D": "perplexed"
+      },
+      "marked_answer": "D",
+      "marked_answer_text": "perplexed",
+      "source_page": 28
+    },
+    {
+      "number": 87,
+      "question": "It's not easy for him to accept the decision, but he is finally at _______ with the reality.",
+      "options": {
+        "A": "serenity",
+        "B": "calmness",
+        "C": "peace",
+        "D": "silence"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "peace",
+      "source_page": 28
+    },
+    {
+      "number": 88,
+      "question": "Our product's selling price experienced a 10% [plunge] in the past two weeks.",
+      "options": {
+        "A": "sharp increase",
+        "B": "sharp decrease",
+        "C": "obvious fluctuation",
+        "D": "obvious change"
+      },
+      "marked_answer": "B",
+      "marked_answer_text": "sharp decrease",
+      "source_page": 28
+    },
+    {
+      "number": 89,
+      "question": "You do not need a thorough change, but you will need to [refine] some of your teaching methods.",
+      "options": {
+        "A": "implement",
+        "B": "alter",
+        "C": "improve",
+        "D": "apply"
+      },
+      "marked_answer": "C",
+      "marked_answer_text": "improve",
+      "source_page": 28
+    },
+    {
+      "number": 90,
+      "question": "The bad weather has eventually ________ back the launching of Mars spacecraft by several weeks.",
+      "options": {
+        "A": "set",
+        "B": "drew",
+        "C": "kept",
+        "D": "taken"
+      },
+      "marked_answer": "A",
+      "marked_answer_text": "set",
+      "source_page": 29
+    }
+  ]
+}
