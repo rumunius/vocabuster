@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+
+*.log
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+desktop.ini
